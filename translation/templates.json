@@ -1,0 +1,1912 @@
+[
+  {
+    "re": "^This\\ is\\ the\\ time\\ you\\ have\\ left\\ to\\ make\\ your\\ move\\.\\ The\\ turn\\ will\\ be\\ transferred\\ to\\ another\\ player\\ when\\ the\\ time\\ runs\\ out\\.\\ If\\ you\\ make\\ no\\ actions\\ during\\ your\\ turn\\ and\\ run\\ out\\ of\\ time,\\ you\\ will\\ get\\ a\\ skip\\ strike\\.\\ The\\ background\\ color\\ indicates\\ your\\ number\\ of\\ strikes\\.\\ Blue\\ =\\ 0,\\ Orange\\ =\\ 1,\\ Red\\ =\\ 2\\.\\ After\\ (.+?)\\ skips,\\ you\\ will\\ be\\ kicked\\ from\\ the\\ game\\.\\\n\\\nYou\\ have\\ been\\ skipped\\ (.+?)\\ times\\ in\\ this\\ game\\.$",
+    "zh": "这是你剩余的行动时间。时间用尽后，回合将转交给其他玩家。如果你在自己的回合里没有任何行动且时间耗尽，就会被记一次跳过。背景颜色显示你累计被跳过几次：蓝色 = 0，橙色 = 1，红色 = 2。累计被跳过 {1} 次后，你将被踢出游戏。\n\n你在本局游戏中已被跳过 {0} 次。",
+    "en": "This is the time you have left to make your move. The turn will be transferred to another player when the time runs out. If you make no actions during your turn and run out of time, you will get a skip strike. The background color indicates your number of strikes. Blue = 0, Orange = 1, Red = 2. After {1} skips, you will be kicked from the game.\n\nYou have been skipped {0} times in this game."
+  },
+  {
+    "re": "^The\\ (.+?)\\ have\\ lain\\ trapped\\ in\\ the\\ far\\ reaches\\ of\\ the\\ freezing\\ tundra\\ for\\ eons,\\ but\\ were\\ blessed\\ by\\ the\\ unknowable\\ Gaami\\ with\\ the\\ power\\ to\\ expand\\ their\\ unnatural\\ icy\\ terrain\\ farther\\ than\\ the\\ weather\\ permits\\.\\ \\\n\\\nWith\\ the\\ might\\ of\\ sleds\\ and\\ Mamoos,\\ the\\ mystical\\ (.+?)\\ are\\ determined\\ to\\ entomb\\ the\\ Square\\ in\\ ice\\ and\\ transform\\ the\\ land\\ into\\ a\\ frigid\\ paradise\\.$",
+    "zh": "{0}在极寒冻原的尽头被困了千万年，直到不可名状的加米赐予他们祝福，让他们能把反常的冰封地形扩展到气候允许的范围之外。\n\n凭借雪橇与玛穆的力量，神秘的{0}决心让方块大陆长眠于冰雪之下，把这片土地变成凛冬的乐土。",
+    "en": "The {0} have lain trapped in the far reaches of the freezing tundra for eons, but were blessed by the unknowable Gaami with the power to expand their unnatural icy terrain farther than the weather permits. \n\nWith the might of sleds and Mamoos, the mystical {0} are determined to entomb the Square in ice and transform the land into a frigid paradise."
+  },
+  {
+    "re": "^To\\ improve\\ Polytopia\\ with\\ usage\\ statistics\\ and\\ to\\ store\\ your\\ high\\ scores\\ and\\ settings\\ we\\ need\\ your\\ approval\\ to\\ access\\ to\\ some\\ personal\\ data\\.\\\nYou\\ can\\ read\\ more\\ about\\ what\\ data\\ we\\ collect\\ in\\ our\\ <u><a\\ href='(.+?)'>privacy\\ policy</a></u>\\.\\\n\\(You\\ can\\ revoke\\ your\\ approval\\ at\\ any\\ time\\ in\\ the\\ 'Throne\\ Room'\\)$",
+    "zh": "为了借助使用统计改进 Polytopia，并保存你的高分与设置，我们需要获得你的许可，以访问部分个人数据。\n关于我们收集哪些数据，你可以在我们的<u><a href='{0}'>隐私政策</a></u>中了解更多。\n（你随时可以在「王座厅」撤销许可）",
+    "en": "To improve Polytopia with usage statistics and to store your high scores and settings we need your approval to access to some personal data.\nYou can read more about what data we collect in our <u><a href='{0}'>privacy policy</a></u>.\n(You can revoke your approval at any time in the 'Throne Room')"
+  },
+  {
+    "re": "^The\\ (.+?)\\ love\\ expensive\\ things,\\ jewels,\\ rare\\ spices\\ and\\ exclusive\\ ornaments\\.\\ That\\ is\\ also\\ why\\ they\\ are\\ the\\ most\\ expensive\\ tribe\\ in\\ Polytopia!\\\n\\\nTheir\\ citizens\\ lead\\ very\\ comfortable\\ lives,\\ draped\\ in\\ the\\ finest\\ purple\\ silk\\.\\ But\\ will\\ they\\ survive\\ outside\\ of\\ their\\ beloved\\ capital\\?$",
+    "zh": "{0}钟爱昂贵之物、珠宝、稀有香料和独一无二的饰品。也正因如此，他们是低模之战中最昂贵的部落！\n\n他们的市民身着最上乘的紫色丝绸，过着极为舒适的生活。但离开心爱的首都之后，他们还能活下去吗？",
+    "en": "The {0} love expensive things, jewels, rare spices and exclusive ornaments. That is also why they are the most expensive tribe in Polytopia!\n\nTheir citizens lead very comfortable lives, draped in the finest purple silk. But will they survive outside of their beloved capital?"
+  },
+  {
+    "re": "^In\\ order\\ to\\ let\\ you\\ participate\\ in\\ high\\ score\\ lists\\ and\\ multiplayer\\ games,\\ we\\ need\\ your\\ permission\\ to\\ store\\ some\\ data\\ related\\ to\\ you\\ and\\ your\\ Polytopia\\ activities\\ on\\ our\\ servers\\.\\ For\\ more\\ info,\\ read\\ our\\ <u><a\\ href='(.+?)'>privacy\\ policy</a></u>\\.$",
+    "zh": "为了让你能参与排行榜和多人游戏，我们需要获得你的许可，将一些与你个人及你在低模之战中的活动相关的数据存储在我们的服务器上。如需了解更多信息，请阅读我们的 <u><a href='{0}'>隐私政策</a></u>。",
+    "en": "In order to let you participate in high score lists and multiplayer games, we need your permission to store some data related to you and your Polytopia activities on our servers. For more info, read our <u><a href='{0}'>privacy policy</a></u>."
+  },
+  {
+    "re": "^The\\ tranquil\\ and\\ wise\\ (.+?)\\ tribe\\ inhabits\\ the\\ harshest,\\ windiest\\ and\\ highest\\ mountain\\ range\\ of\\ the\\ square,\\ where\\ they\\ have\\ found\\ inner\\ peace\\ by\\ meditating\\ in\\ the\\ eternal\\ evening\\ light\\.$",
+    "zh": "宁静而智慧的{0}部落栖居于方块大陆上最严酷、风最大、海拔最高的山脉，他们在永恒的暮光中冥想，寻得了内心的平静。",
+    "en": "The tranquil and wise {0} tribe inhabits the harshest, windiest and highest mountain range of the square, where they have found inner peace by meditating in the eternal evening light."
+  },
+  {
+    "re": "^Led\\ by\\ their\\ Shaman,\\ the\\ (.+?)\\ train\\ gigantic\\ bugs,\\ use\\ their\\ enemies\\ to\\ fertilize\\ their\\ fungi\\ farms\\ and\\ utilize\\ crippling\\ poisons\\ to\\ vanquish\\ all\\ who\\ would\\ threaten\\ their\\ marshy\\ home!$",
+    "zh": "在萨满的带领下，{0}驯养巨型虫豸，拿敌人给真菌农场施肥，并用令人动弹不得的剧毒击垮所有胆敢威胁其沼泽家园的对手！",
+    "en": "Led by their Shaman, the {0} train gigantic bugs, use their enemies to fertilize their fungi farms and utilize crippling poisons to vanquish all who would threaten their marshy home!"
+  },
+  {
+    "re": "^The\\ (.+?)\\ tribe\\ worship\\ the\\ Bird\\ Gods\\ of\\ the\\ red\\ soil\\ and\\ live\\ in\\ harmony\\ with\\ the\\ natural\\ symmetry\\ of\\ their\\ cubistic\\ jungles\\.\\ They\\ are\\ commonly\\ seen\\ riding\\ huge\\ flightless\\ birds\\.$",
+    "zh": "{0}部落崇拜红土之上的鸟神，与他们方块状丛林的天然对称和谐共处。人们常看到他们骑着巨大的无翼鸟。",
+    "en": "The {0} tribe worship the Bird Gods of the red soil and live in harmony with the natural symmetry of their cubistic jungles. They are commonly seen riding huge flightless birds."
+  },
+  {
+    "re": "^You\\ currently\\ allow\\ Polytopia\\ to\\ access\\ some\\ personal\\ data\\ to\\ improve\\ service\\ and\\ store\\ your\\ high\\ scores\\ etc\\.\\ For\\ more\\ info,\\ read\\ our\\ <u><a\\ href='(.+?)'>privacy\\ policy</a></u>\\.$",
+    "zh": "你目前允许低模之战访问部分个人数据，以改进服务、保存你的高分等。如需了解更多信息，请阅读我们的<u><a href='{0}'>隐私政策</a></u>。",
+    "en": "You currently allow Polytopia to access some personal data to improve service and store your high scores etc. For more info, read our <u><a href='{0}'>privacy policy</a></u>."
+  },
+  {
+    "re": "^The\\ (.+?)\\ are\\ a\\ breakout\\ group\\ of\\ Polytopians\\ who\\ moved\\ to\\ the\\ swampy\\ forests\\ and\\ learned\\ to\\ live\\ with\\ the\\ Ciru\\ Bug,\\ which\\ attaches\\ to\\ their\\ faces\\ and\\ merges\\ with\\ their\\ brains\\.$",
+    "zh": "{0}是由低模人分化出的一支族群，他们迁入沼泽林地，学会了与「奇鲁虫」共存——这种虫子会贴在他们脸上，与他们的脑子融为一体。",
+    "en": "The {0} are a breakout group of Polytopians who moved to the swampy forests and learned to live with the Ciru Bug, which attaches to their faces and merges with their brains."
+  },
+  {
+    "re": "^The\\ (.+?)\\ started\\ out\\ as\\ a\\ nomadic\\ tribe\\ in\\ the\\ beautiful\\ harsh\\ Khalee\\ plains\\.\\ Now\\ they\\ are\\ the\\ traders\\ of\\ the\\ Square,\\ connecting\\ their\\ empire\\ with\\ impressive\\ trade\\ routes\\.$",
+    "zh": "{0}最初是卡利平原上的一支游牧部落——那片土地美丽而严酷。如今他们是方块大陆的商人，用令人惊叹的贸易路线连接起自己的帝国。",
+    "en": "The {0} started out as a nomadic tribe in the beautiful harsh Khalee plains. Now they are the traders of the Square, connecting their empire with impressive trade routes."
+  },
+  {
+    "re": "^(.+?)\\ players\\ have\\ signed\\ up\\ for\\ this\\ tournament\\.\\\n\\\nPlayers\\ must\\ confirm\\ their\\ participation\\ to\\ secure\\ their\\ spot\\.\\ This\\ tournament\\ has\\ (.+?)\\ slots\\ \\-\\ first\\ come,\\ first\\ served\\.$",
+    "zh": "已有 {0} 名玩家报名参加本赛事。\n\n玩家须确认参赛才能锁定席位。本赛事共有 {1} 个名额，先到先得。",
+    "en": "{0} players have signed up for this tournament.\n\nPlayers must confirm their participation to secure their spot. This tournament has {1} slots - first come, first served."
+  },
+  {
+    "re": "^You\\ currently\\ allow\\ Polytopia\\ to\\ handle\\ data\\ related\\ to\\ your\\ Polytopia\\ activities\\ on\\ our\\ servers\\.\\ For\\ more\\ info,\\ read\\ our\\ <u><a\\ href='(.+?)'>privacy\\ policy</a></u>\\.$",
+    "zh": "你目前授权《低模之战》在我们服务器上处理与你游戏内活动相关的数据。详情请参阅我们的<u><a href='{0}'>隐私政策</a></u>。",
+    "en": "You currently allow Polytopia to handle data related to your Polytopia activities on our servers. For more info, read our <u><a href='{0}'>privacy policy</a></u>."
+  },
+  {
+    "re": "^(.+?)\\ start\\ with\\ the\\ ability\\ to\\ construct\\ land\\ buildings\\ on\\ the\\ water\\ and\\ their\\ naturally\\ flooded\\ terrain\\ provide\\ movement\\ for\\ both\\ land\\ and\\ aquatic\\ units\\.$",
+    "zh": "{0}开局就拥有在水上建造陆地建筑的能力，其天然淹没的地形可供陆地与水中单位通行。",
+    "en": "{0} start with the ability to construct land buildings on the water and their naturally flooded terrain provide movement for both land and aquatic units."
+  },
+  {
+    "re": "^To\\ save\\ personal\\ data\\ like\\ high\\ scores\\ and\\ usage\\ statistics\\ we\\ need\\ your\\ approval\\.\\ For\\ more\\ info,\\ read\\ our\\ <u><a\\ href='(.+?)'>privacy\\ policy</a></u>\\.$",
+    "zh": "为了保存高分、使用统计等个人数据，我们需要你的同意。详情请阅读我们的<u><a href='{0}'>隐私政策</a></u>。",
+    "en": "To save personal data like high scores and usage statistics we need your approval. For more info, read our <u><a href='{0}'>privacy policy</a></u>."
+  },
+  {
+    "re": "^You\\ have\\ established\\ an\\ embassy\\ in\\ the\\ (.+?)\\ capital\\.\\ It\\ will\\ give\\ you\\ both\\ (.+?)\\ stars\\ per\\ turn,\\ when\\ you\\ have\\ a\\ peace\\ treaty\\ the\\ income\\ is\\ doubled\\.$",
+    "zh": "你已在{0}的首都建立了大使馆。大使馆每回合为双方各提供 {1} 颗星星；签订和平条约期间收入翻倍。",
+    "en": "You have established an embassy in the {0} capital. It will give you both {1} stars per turn, when you have a peace treaty the income is doubled."
+  },
+  {
+    "re": "^(.+?)\\ established\\ an\\ embassy\\ in\\ your\\ capital\\.\\ It\\ will\\ give\\ you\\ both\\ (.+?)\\ stars\\ per\\ turn\\.\\ The\\ income\\ is\\ doubled\\ if\\ you\\ have\\ a\\ peace\\ treaty\\.$",
+    "zh": "{0} 在你的首都设立了大使馆。双方每回合都将获得 {1} 颗星星。若已缔结和平条约，收入翻倍。",
+    "en": "{0} established an embassy in your capital. It will give you both {1} stars per turn. The income is doubled if you have a peace treaty."
+  },
+  {
+    "re": "^Your\\ capital\\ has\\ been\\ captured\\ by\\ the\\ (.+?)\\ hordes!\\ All\\ your\\ trade\\ connections\\ are\\ cancelled\\ until\\ you\\ regain\\ control\\ of\\ your\\ capital$",
+    "zh": "你的首都已被 {0} 的部众攻占！在你夺回首都之前，所有贸易连接都会中断",
+    "en": "Your capital has been captured by the {0} hordes! All your trade connections are cancelled until you regain control of your capital"
+  },
+  {
+    "re": "^Do\\ you\\ want\\ to\\ skip\\ (.+?)\\ this\\ turn\\?\\ Alternatively\\ you\\ can\\ kick\\ this\\ person\\ from\\ the\\ game,\\ letting\\ a\\ bot\\ take\\ control\\ of\\ the\\ tribe\\.$",
+    "zh": "你想跳过{0}在本回合的行动吗？你也可以把这名玩家踢出游戏，让机器人接管该部落。",
+    "en": "Do you want to skip {0} this turn? Alternatively you can kick this person from the game, letting a bot take control of the tribe."
+  },
+  {
+    "re": "^You\\ have\\ been\\ chosen\\ to\\ rule\\ the\\ (.+?)\\ tribe\\.\\ Explore\\ the\\ world\\ and\\ expand\\ your\\ empire,\\ but\\ watch\\ out\\ for\\ the\\ other\\ tribes\\.$",
+    "zh": "你被选中统治{0}部落。探索世界，扩张你的帝国，但要提防其他部落。",
+    "en": "You have been chosen to rule the {0} tribe. Explore the world and expand your empire, but watch out for the other tribes."
+  },
+  {
+    "re": "^(.+?)/(.+?)\\ registered\\ players\\ have\\ confirmed\\ their\\ participation\\.\\\n\\\nThis\\ tournament\\ has\\ (.+?)\\ slots\\ \\-\\ first\\ come,\\ first\\ served\\.$",
+    "zh": "已有 {0}/{1} 名报名玩家确认参赛。\n\n本锦标赛共有 {2} 个名额——先到先得。",
+    "en": "{0}/{1} registered players have confirmed their participation.\n\nThis tournament has {2} slots - first come, first served."
+  },
+  {
+    "re": "^(.+?)\\ suggests\\ a\\ peace\\ treaty\\.\\ If\\ you\\ accept\\ you\\ will\\ not\\ be\\ able\\ to\\ attack\\ each\\ other\\ until\\ one\\ of\\ you\\ breaks\\ the\\ treaty$",
+    "zh": "{0} 提出缔结和平条约。如果你接受，双方在任一方撕毁条约之前都不能互相攻击",
+    "en": "{0} suggests a peace treaty. If you accept you will not be able to attack each other until one of you breaks the treaty"
+  },
+  {
+    "re": "^You\\ have\\ captured\\ the\\ (.+?)\\ capital!\\ All\\ their\\ trade\\ connections\\ are\\ cancelled\\ until\\ they\\ regain\\ control\\ of\\ their\\ capital$",
+    "zh": "你攻占了{0}的首都！在他们重新夺回首都之前，其所有贸易连线都将中断",
+    "en": "You have captured the {0} capital! All their trade connections are cancelled until they regain control of their capital"
+  },
+  {
+    "re": "^This\\ game\\ is\\ using\\ a\\ newer\\ version\\ of\\ Polytopia,\\ you\\ need\\ to\\ update\\ to\\ the\\ latest\\ version\\ before\\ you\\ can\\ play\\.\\ \\((.+?)\\)$",
+    "zh": "该游戏使用了更新版本的低模之战，你需要先更新到最新版本才能游玩。（{0}）",
+    "en": "This game is using a newer version of Polytopia, you need to update to the latest version before you can play. ({0})"
+  },
+  {
+    "re": "^This\\ game\\ is\\ using\\ a\\ newer\\ version\\ of\\ Polytopia,\\ you\\ need\\ to\\ head\\ over\\ to\\ (.+?)\\ and\\ update\\ it\\ before\\ you\\ can\\ play\\.$",
+    "zh": "该游戏使用的是更新版本的低模之战，你需要前往 {0} 更新后才能游玩。",
+    "en": "This game is using a newer version of Polytopia, you need to head over to {0} and update it before you can play."
+  },
+  {
+    "re": "^Using\\ (.+?)\\ ensures\\ that\\ you\\ have\\ a\\ unique\\ and\\ persistent\\ Player\\ ID\\ that\\ will\\ keep\\ your\\ data\\ safe\\ across\\ devices\\.$",
+    "zh": "使用 {0} 可以确保你拥有唯一且持久的玩家 ID，让你的数据在不同设备间安全无虞。",
+    "en": "Using {0} ensures that you have a unique and persistent Player ID that will keep your data safe across devices."
+  },
+  {
+    "re": "^(.+?)\\ poison\\ any\\ unit\\ that\\ step\\ on\\ them\\.\\ Poisoned\\ units\\ lose\\ all\\ defense\\ bonuses\\ and\\ spread\\ spores\\ when\\ they\\ die\\.$",
+    "zh": "{0}会使踩上去的任何单位中毒。中毒单位会失去全部防御加成，并在死亡时散播孢子。",
+    "en": "{0} poison any unit that step on them. Poisoned units lose all defense bonuses and spread spores when they die."
+  },
+  {
+    "re": "^The\\ yellow\\ autumn\\ leaves\\ of\\ the\\ (.+?)\\ woods\\ are\\ perfect\\ hideouts\\ for\\ its\\ peculiar\\ mushroom\\ stuffing\\ inhabitants\\.$",
+    "zh": "{0}林地金黄的秋叶，是那些古怪的蘑菇馅居民绝佳的藏身处。",
+    "en": "The yellow autumn leaves of the {0} woods are perfect hideouts for its peculiar mushroom stuffing inhabitants."
+  },
+  {
+    "re": "^The\\ mysterious\\ (.+?)\\ defend\\ their\\ woodland\\ homes\\ with\\ colorful\\ magic\\ and\\ the\\ ferocity\\ of\\ fire\\-breathing\\ dragons!$",
+    "zh": "神秘的{0}用绚丽的魔法和喷火巨龙的凶猛，守卫着自己的林地家园！",
+    "en": "The mysterious {0} defend their woodland homes with colorful magic and the ferocity of fire-breathing dragons!"
+  },
+  {
+    "re": "^(.+?)\\ upgraded\\ to\\ level\\ (.+?)\\ and\\ its\\ production\\ has\\ increased\\ (.+?)\\.\\ You\\ also\\ get\\ to\\ pick\\ an\\ additional\\ reward:$",
+    "zh": "{0} 已升级到 {1} 级，产量提高了 {2}。你还可以额外选择一项奖励：",
+    "en": "{0} upgraded to level {1} and its production has increased {2}. You also get to pick an additional reward:"
+  },
+  {
+    "re": "^Your\\ version\\ of\\ Polytopia\\ is\\ too\\ old\\.\\ Update\\ to\\ the\\ latest\\ version\\ to\\ start\\ a\\ new\\ multiplayer\\ game\\ \\((.+?)\\)$",
+    "zh": "你的《低模之战》版本过旧。请更新到最新版本以开始新的多人游戏（{0}）",
+    "en": "Your version of Polytopia is too old. Update to the latest version to start a new multiplayer game ({0})"
+  },
+  {
+    "re": "^(.+?)\\ has\\ broken\\ the\\ peace\\ treaty\\.\\ Next\\ turn\\ you\\ will\\ be\\ able\\ to\\ attack\\ each\\ other\\ again\\ so\\ get\\ prepared!$",
+    "zh": "{0} 撕毁了和平条约。下个回合你们就能再次互相攻击，做好准备！",
+    "en": "{0} has broken the peace treaty. Next turn you will be able to attack each other again so get prepared!"
+  },
+  {
+    "re": "^(.+?)\\ thrive\\ on\\ the\\ warm\\ savannah,\\ cultivating\\ the\\ rich\\ soil\\ to\\ provide\\ food\\ for\\ their\\ mighty\\ population\\.$",
+    "zh": "{0} 在温暖的稀树草原上繁衍生息，耕耘肥沃的土壤，供养庞大的人口。",
+    "en": "{0} thrive on the warm savannah, cultivating the rich soil to provide food for their mighty population."
+  },
+  {
+    "re": "^Surviving\\ the\\ harsh\\ eternal\\ winter\\ of\\ the\\ (.+?)\\ woods\\ is\\ not\\ an\\ easy\\ task,\\ but\\ (.+?)\\ seems\\ to\\ thrive\\ here\\.$",
+    "zh": "在{0}林地严酷无尽的寒冬中活下来绝非易事，但{0}似乎在这里如鱼得水。",
+    "en": "Surviving the harsh eternal winter of the {0} woods is not an easy task, but {0} seems to thrive here."
+  },
+  {
+    "re": "^White\\ sandy\\ beaches\\ with\\ coconut\\ palms\\.\\ Abundance\\ of\\ fruit\\ and\\ fish\\.\\ Welcome\\ to\\ the\\ home\\ of\\ the\\ (.+?)\\.$",
+    "zh": "椰影摇曳的白沙滩，丰饶的野果与鱼群。欢迎来到{0}的家园。",
+    "en": "White sandy beaches with coconut palms. Abundance of fruit and fish. Welcome to the home of the {0}."
+  },
+  {
+    "re": "^If\\ you\\ stay\\ in\\ the\\ bottom\\ (.+?)\\ of\\ this\\ league\\ you\\ will\\ be\\ demoted\\ to\\ the\\ previous\\ league\\ next\\ week!$",
+    "zh": "如果你在本周结束时仍位于本联赛后 {0} 名，下周将被降级至上一级联赛！",
+    "en": "If you stay in the bottom {0} of this league you will be demoted to the previous league next week!"
+  },
+  {
+    "re": "^You\\ have\\ been\\ automatically\\ kicked\\ from\\ the\\ game\\ (.+?)\\ since\\ you\\ were\\ auto\\ skipped\\ too\\ many\\ times\\.$",
+    "zh": "你因多次被自动跳过，已被系统自动移出游戏 {0}。",
+    "en": "You have been automatically kicked from the game {0} since you were auto skipped too many times."
+  },
+  {
+    "re": "^(.+?)\\ needs\\ to\\ update\\ to\\ the\\ latest\\ version\\ of\\ Polytopia\\ before\\ you\\ can\\ invite\\ them\\ to\\ new\\ games\\.$",
+    "zh": "{0} 需要先更新到最新版本的 Polytopia，你才能邀请对方加入新游戏。",
+    "en": "{0} needs to update to the latest version of Polytopia before you can invite them to new games."
+  },
+  {
+    "re": "^If\\ you\\ stay\\ in\\ the\\ bottom\\ (.+?)\\ of\\ this\\ league\\ you\\ will\\ be\\ demoted\\ the\\ previous\\ league\\ next\\ week!$",
+    "zh": "如果你停留在本联赛的倒数 {0} 名，下周就会被降回上一个联赛！",
+    "en": "If you stay in the bottom {0} of this league you will be demoted the previous league next week!"
+  },
+  {
+    "re": "^You\\ can\\ now\\ construct\\ (.+?)!\\ This\\ epic\\ monument\\ will\\ bring\\ wealth\\ and\\ glory\\ to\\ the\\ nearest\\ city\\.$",
+    "zh": "你现在可以建造 {0}！这座史诗纪念碑将为最近的城市带来财富与荣耀。",
+    "en": "You can now construct {0}! This epic monument will bring wealth and glory to the nearest city."
+  },
+  {
+    "re": "^This\\ tournament\\ has\\ special\\ entry\\ requirements\\.\\ Please\\ go\\ to\\ Challengermode\\ to\\ join\\ it\\.\\ \\((.+?)\\)$",
+    "zh": "该锦标赛有特殊的参赛要求。请前往 Challengermode 报名。（{0}）",
+    "en": "This tournament has special entry requirements. Please go to Challengermode to join it. ({0})"
+  },
+  {
+    "re": "^An\\ error\\ occurred\\.\\ Please\\ try\\ again\\ or\\ head\\ to\\ Challengermode\\ if\\ the\\ issue\\ persists\\.\\ \\((.+?)\\)$",
+    "zh": "发生错误。请重试；如果问题仍然存在，请前往 Challengermode。（{0}）",
+    "en": "An error occurred. Please try again or head to Challengermode if the issue persists. ({0})"
+  },
+  {
+    "re": "^A\\ (.+?)\\ from\\ the\\ (.+?)\\ tribe\\ has\\ infiltrated\\ the\\ city\\ of\\ (.+?)\\ and\\ incited\\ a\\ revolt\\ against\\ you!$",
+    "zh": "{1}部落的{0}潜入了{2}，并煽动了一场针对你的叛乱！",
+    "en": "A {0} from the {1} tribe has infiltrated the city of {2} and incited a revolt against you!"
+  },
+  {
+    "re": "^(.+?)\\ creates\\ a\\ bridge\\ that\\ any\\ unit\\ can\\ move\\ on,\\ ignoring\\ the\\ terrain\\ type\\ underneath\\.$",
+    "zh": "{0} 会架起一座桥，任何单位都能通行，并忽略桥下的地形。",
+    "en": "{0} creates a bridge that any unit can move on, ignoring the terrain type underneath."
+  },
+  {
+    "re": "^You\\ cannot\\ do\\ this\\ right\\ now\\.\\ Please\\ go\\ to\\ Challengermode\\ for\\ more\\ information\\.\\ \\((.+?)\\)$",
+    "zh": "你现在无法执行此操作。请前往 Challengermode 了解更多信息。（{0}）",
+    "en": "You cannot do this right now. Please go to Challengermode for more information. ({0})"
+  },
+  {
+    "re": "^(.+?)\\ has\\ accepted\\ your\\ peace\\ treaty!\\ While\\ at\\ peace,\\ no\\ hostile\\ actions\\ can\\ be\\ taken\\.$",
+    "zh": "{0}已接受你的和平条约！和平期间，双方都不能采取敌对行动。",
+    "en": "{0} has accepted your peace treaty! While at peace, no hostile actions can be taken."
+  },
+  {
+    "re": "^Do\\ you\\ want\\ to\\ kick\\ (.+?)\\ out\\ of\\ from\\ this\\ game\\?\\ A\\ bot\\ will\\ take\\ control\\ of\\ the\\ tribe\\.$",
+    "zh": "你想把 {0} 踢出这局游戏吗？该部落将由机器人接管。",
+    "en": "Do you want to kick {0} out of from this game? A bot will take control of the tribe."
+  },
+  {
+    "re": "^(.+?)\\ has\\ kicked\\ you\\ from\\ the\\ game\\ (.+?)\\ since\\ you\\ took\\ too\\ long\\ to\\ finish\\ your\\ turn\\.$",
+    "zh": "由于你完成回合耗时过久，{0}已将你踢出游戏 {1}。",
+    "en": "{0} has kicked you from the game {1} since you took too long to finish your turn."
+  },
+  {
+    "re": "^(.+?)\\ starts\\ the\\ game\\ with\\ the\\ ability\\ to\\ freeze\\ surrounding\\ terrain\\ using\\ Moonies\\.$",
+    "zh": "{0}开局即拥有用月币冻结周边地形的能力。",
+    "en": "{0} starts the game with the ability to freeze surrounding terrain using Moonies."
+  },
+  {
+    "re": "^(.+?)\\ creates\\ trade\\ routes\\ through\\ (.+?)\\ to\\ any\\ other\\ (.+?)\\ within\\ a\\ (.+?)\\ tiles\\ radius\\.$",
+    "zh": "{1} 通过 {0}，与 {2} 格半径内的其他 {1} 建立贸易路线。",
+    "en": "{1} creates trade routes through {0} to any other {1} within a {2} tiles radius."
+  },
+  {
+    "re": "^(.+?)\\ was\\ kicked\\ from\\ the\\ game\\ (.+?)\\ since\\ they\\ took\\ too\\ long\\ to\\ finish\\ their\\ turn\\.$",
+    "zh": "{0} 因回合耗时过长被踢出了游戏 {1}。",
+    "en": "{0} was kicked from the game {1} since they took too long to finish their turn."
+  },
+  {
+    "re": "^Huge\\ mountains\\ and\\ green\\ valleys\\.\\ The\\ (.+?)\\ climate\\ is\\ perfect\\ for\\ growing\\ fruit\\.$",
+    "zh": "巍峨的群山与翠绿的山谷。{0}的气候非常适合种植水果。",
+    "en": "Huge mountains and green valleys. The {0} climate is perfect for growing fruit."
+  },
+  {
+    "re": "^The\\ discovery\\ of\\ this\\ (.+?)\\ tribe\\ gives\\ you\\ a\\ one\\ time\\ trade\\ boost\\ of\\ (.+?)\\ stars!$",
+    "zh": "发现这个{0}部落，为你带来一次性 {1} 颗星的贸易加成！",
+    "en": "The discovery of this {0} tribe gives you a one time trade boost of {1} stars!"
+  },
+  {
+    "re": "^(.+?)\\ is\\ the\\ former\\ capital\\ of\\ the\\ (.+?)\\ empire,\\ currently\\ occupied\\ by\\ (.+?)\\ forces$",
+    "zh": "{0} 是{1}帝国的旧都，目前被{2}的军队占领",
+    "en": "{0} is the former capital of the {1} empire, currently occupied by {2} forces"
+  },
+  {
+    "re": "^You\\ have\\ (.+?)\\ to\\ make\\ your\\ move,\\ after\\ that\\ you\\ will\\ be\\ removed\\ from\\ the\\ game\\.$",
+    "zh": "你有 {0} 的时间行动，超时后将被移出游戏。",
+    "en": "You have {0} to make your move, after that you will be removed from the game."
+  },
+  {
+    "re": "^Hi\\ (.+?)!\\ \\\n\\\nTo\\ play\\ online\\ multiplayer\\ there\\ are\\ a\\ few\\ things\\ you\\ need\\ to\\ fix:$",
+    "zh": "你好，{0}！\n\n要玩在线多人游戏，有几件事需要先处理：",
+    "en": "Hi {0}! \n\nTo play online multiplayer there are a few things you need to fix:"
+  },
+  {
+    "re": "^(.+?)\\ connect\\ to\\ cities\\ and\\ other\\ (.+?)\\ through\\ (.+?),\\ within\\ a\\ (.+?)\\ tiles\\ radius\\.$",
+    "zh": "{1}通过{0}，与半径 {2} 格内的城市和其他{1}相连。",
+    "en": "{1} connect to cities and other {1} through {0}, within a {2} tiles radius."
+  },
+  {
+    "re": "^The\\ game\\ (.+?)\\ has\\ been\\ deleted\\ because\\ all\\ other\\ players\\ rejected\\ the\\ game\\.$",
+    "zh": "由于其他所有玩家都拒绝了这场游戏，游戏 {0} 已被删除。",
+    "en": "The game {0} has been deleted because all other players rejected the game."
+  },
+  {
+    "re": "^You\\ started\\ a\\ riot\\ in\\ (.+?)\\ and\\ stole\\ all\\ the\\ stars\\ they\\ produce\\ this\\ turn!$",
+    "zh": "你在{0}煽动了暴乱，抢走了它本回合产出的所有星星！",
+    "en": "You started a riot in {0} and stole all the stars they produce this turn!"
+  },
+  {
+    "re": "^The\\ seemingly\\ endless,\\ sun\\ blessed\\ desert\\ is\\ the\\ home\\ of\\ the\\ (.+?)\\ tribe\\.$",
+    "zh": "看似无边无际、受阳光眷顾的沙漠，是 {0} 部落的家园。",
+    "en": "The seemingly endless, sun blessed desert is the home of the {0} tribe."
+  },
+  {
+    "re": "^\\(!\\)You\\ need\\ to\\ sign\\ in\\ with\\ (.+?)\\ to\\ save\\ your\\ game\\ data\\ and\\ high\\ scores\\.$",
+    "zh": "(!)你需要使用 {0} 登录，才能保存游戏数据和高分记录。",
+    "en": "(!)You need to sign in with {0} to save your game data and high scores."
+  },
+  {
+    "re": "^Disembarking\\ this\\ unit\\ will\\ dismantle\\ your\\ (.+?)\\.\\ Do\\ you\\ wish\\ to\\ proceed\\?$",
+    "zh": "让该单位下船会拆解你的{0}。要继续吗？",
+    "en": "Disembarking this unit will dismantle your {0}. Do you wish to proceed?"
+  },
+  {
+    "re": "^(.+?)\\ has\\ (.+?)\\ to\\ make\\ a\\ move\\.\\ Send\\ a\\ rude\\ reminder\\ to\\ make\\ (.+?)\\ hurry\\ up\\?$",
+    "zh": "{0} 还有 {1} 的时间行动。要发一条不客气的提醒催 {0} 快点吗？",
+    "en": "{0} has {1} to make a move. Send a rude reminder to make {0} hurry up?"
+  },
+  {
+    "re": "^This\\ game\\ is\\ still\\ ongoing,\\ you\\ can\\ view\\ it\\ once\\ it\\ has\\ ended\\ \\((.+?)\\)$",
+    "zh": "这局游戏仍在进行中，结束后才能查看（{0}）",
+    "en": "This game is still ongoing, you can view it once it has ended ({0})"
+  },
+  {
+    "re": "^(.+?)\\ was\\ automatically\\ kicked\\ from\\ the\\ game\\ (.+?)\\ and\\ is\\ now\\ frozen\\.$",
+    "zh": "{0} 已被自动踢出游戏 {1}，现处于冻结状态。",
+    "en": "{0} was automatically kicked from the game {1} and is now frozen."
+  },
+  {
+    "re": "^(.+?)\\ ran\\ out\\ of\\ time\\.\\ The\\ turn\\ was\\ transferred\\ to\\ another\\ player\\.$",
+    "zh": "{0} 超时了。回合已转交给另一名玩家。",
+    "en": "{0} ran out of time. The turn was transferred to another player."
+  },
+  {
+    "re": "^You\\ need\\ to\\ research\\ (.+?)\\ to\\ do\\ this,\\ tap\\ the\\ 'Tech\\ Tree'\\ button\\.$",
+    "zh": "你需要研究{0}才能这么做，请点击「科技树」按钮。",
+    "en": "You need to research {0} to do this, tap the 'Tech Tree' button."
+  },
+  {
+    "re": "^(.+?)\\ start\\ the\\ game\\ with\\ the\\ '(.+?)'\\ tech\\ and\\ a\\ powerful\\ Swordsman\\.$",
+    "zh": "{0}开局即拥有「{1}」科技和一名强力剑士。",
+    "en": "{0} start the game with the '{1}' tech and a powerful Swordsman."
+  },
+  {
+    "re": "^Produces\\ (.+?)\\ for\\ every\\ (.+?)\\ frozen\\ and\\ burned\\ tiles\\ in\\ the\\ world$",
+    "zh": "世界上每有 {1} 块被冻结或被烧毁的格子，就产出 {0}",
+    "en": "Produces {0} for every {1} frozen and burned tiles in the world"
+  },
+  {
+    "re": "^It\\ will\\ also\\ disband\\ the\\ (.+?)\\ units\\ you\\ have\\ in\\ their\\ territory\\.$",
+    "zh": "这还会解散你留在其领土上的 {0} 个单位。",
+    "en": "It will also disband the {0} units you have in their territory."
+  },
+  {
+    "re": "^(.+?)\\ resigned\\ from\\ the\\ game\\ (.+?)\\ and\\ have\\ been\\ replaced\\ by\\ a\\ bot\\.$",
+    "zh": "{0}退出了游戏 {1}，其位置已由机器人接管。",
+    "en": "{0} resigned from the game {1} and have been replaced by a bot."
+  },
+  {
+    "re": "^This\\ tournament\\ will\\ start\\ as\\ soon\\ as\\ (.+?)\\ players\\ have\\ joined\\.$",
+    "zh": "参赛玩家达到 {0} 人后，本届锦标赛将立即开始。",
+    "en": "This tournament will start as soon as {0} players have joined."
+  },
+  {
+    "re": "^You\\ infected\\ (.+?)\\ and\\ destroyed\\ all\\ their\\ production\\ this\\ turn!$",
+    "zh": "你感染了{0}，并在本回合摧毁了他们的全部产出！",
+    "en": "You infected {0} and destroyed all their production this turn!"
+  },
+  {
+    "re": "^(.+?)\\ heals\\ any\\ friendly\\ unit\\ that\\ end\\ their\\ turn\\ next\\ to\\ them\\.$",
+    "zh": "{0} 会治疗在其旁边结束回合的所有友方单位。",
+    "en": "{0} heals any friendly unit that end their turn next to them."
+  },
+  {
+    "re": "^Climb\\ to\\ the\\ top\\ (.+?)\\ of\\ this\\ league\\ to\\ be\\ promoted\\ next\\ week!$",
+    "zh": "在本联赛中跻身前 {0} 名，即可在下周晋级！",
+    "en": "Climb to the top {0} of this league to be promoted next week!"
+  },
+  {
+    "re": "^Stay\\ in\\ the\\ top\\ (.+?)\\ of\\ this\\ league\\ to\\ be\\ promoted\\ next\\ week!$",
+    "zh": "保持在本联赛前 {0} 名，下周即可晋级！",
+    "en": "Stay in the top {0} of this league to be promoted next week!"
+  },
+  {
+    "re": "^You\\ encountered\\ a\\ mighty\\ (.+?)\\ who\\ decided\\ to\\ join\\ your\\ tribe!$",
+    "zh": "你遇到了一名强大的 {0}，它决定加入你的部落！",
+    "en": "You encountered a mighty {0} who decided to join your tribe!"
+  },
+  {
+    "re": "^(.+?)\\ has\\ left\\ the\\ game\\ (.+?)\\ and\\ has\\ been\\ replaced\\ by\\ a\\ bot\\.$",
+    "zh": "{0} 已离开游戏 {1}，由机器人接管。",
+    "en": "{0} has left the game {1} and has been replaced by a bot."
+  },
+  {
+    "re": "^You\\ found\\ some\\ old\\ scrolls\\ containing\\ the\\ secret\\ of\\ (.+?)\\.$",
+    "zh": "你找到了一些古卷，其中记载着{0}的秘密。",
+    "en": "You found some old scrolls containing the secret of {0}."
+  },
+  {
+    "re": "^produces\\ (.+?)\\ per\\ turn\\ for\\ each\\ unique\\ type\\ of\\ (.+?)\\ nearby$",
+    "zh": "附近每有一种不同的{1}，每回合产出 {0}",
+    "en": "produces {0} per turn for each unique type of {1} nearby"
+  },
+  {
+    "re": "^\\((.+?)\\ for\\ every\\ (.+?)\\ frozen\\ and\\ burned\\ tiles\\ in\\ the\\ world\\)$",
+    "zh": "（世界中每 {1} 块冻结或烧毁的格子可获得 {0}）",
+    "en": "({0} for every {1} frozen and burned tiles in the world)"
+  },
+  {
+    "re": "^You\\ encountered\\ an\\ enchanted\\ (.+?)\\ who\\ joined\\ your\\ tribe!$",
+    "zh": "你遇到了一只被附魔的{0}，它加入了你的部落！",
+    "en": "You encountered an enchanted {0} who joined your tribe!"
+  },
+  {
+    "re": "^As\\ a\\ gesture\\ of\\ good\\ will\\ they\\ share\\ the\\ secret\\ of\\ (.+?)!$",
+    "zh": "为表善意，他们分享了 {0} 的秘密！",
+    "en": "As a gesture of good will they share the secret of {0}!"
+  },
+  {
+    "re": "^(.+?)\\ has\\ been\\ started\\ before\\ you\\ accepted\\ an\\ invitation\\.$",
+    "zh": "在你接受邀请之前，{0}就已经开始了。",
+    "en": "{0} has been started before you accepted an invitation."
+  },
+  {
+    "re": "^(.+?)\\ starts\\ the\\ game\\ with\\ the\\ '(.+?)'\\ tech\\ and\\ (.+?)\\ stars\\.$",
+    "zh": "{0}开局即拥有「{1}」科技和 {2} 颗星星。",
+    "en": "{0} starts the game with the '{1}' tech and {2} stars."
+  },
+  {
+    "re": "^A\\ (.+?)\\ from\\ the\\ (.+?)\\ tribe\\ has\\ infected\\ the\\ city\\ of\\ (.+?)!$",
+    "zh": "{1}部落的{0}感染了{2}！",
+    "en": "A {0} from the {1} tribe has infected the city of {2}!"
+  },
+  {
+    "re": "^That\\ will\\ give\\ you\\ an\\ instant\\ reward\\ of\\ (.+?)\\ resources$",
+    "zh": "这会立即为你带来 {0} 资源奖励",
+    "en": "That will give you an instant reward of {0} resources"
+  },
+  {
+    "re": "^(.+?)\\ has\\ reached\\ the\\ (.+?)\\ score\\ limit\\ and\\ won\\ the\\ game!$",
+    "zh": "{1} 达到了 {0} 分上限，赢得了本局游戏！",
+    "en": "{1} has reached the {0} score limit and won the game!"
+  },
+  {
+    "re": "^gives\\ your\\ unit\\ extra\\ strength\\ when\\ defending\\ in\\ (.+?)$",
+    "zh": "使你的单位在 {0} 中防御时获得额外力量",
+    "en": "gives your unit extra strength when defending in {0}"
+  },
+  {
+    "re": "^The\\ (.+?)\\ embassy\\ in\\ your\\ capital\\ has\\ been\\ destroyed\\.$",
+    "zh": "你首都中的{0}大使馆已被摧毁。",
+    "en": "The {0} embassy in your capital has been destroyed."
+  },
+  {
+    "re": "^Your\\ embassy\\ in\\ the\\ (.+?)\\ capital\\ has\\ been\\ destroyed!$",
+    "zh": "你设在{0}首都的大使馆已被摧毁！",
+    "en": "Your embassy in the {0} capital has been destroyed!"
+  },
+  {
+    "re": "^Previous\\ owner\\ left\\ (.+?)\\.\\ You\\ are\\ the\\ new\\ owner\\ now\\.$",
+    "zh": "原房主已离开 {0}，你现在是新的房主。",
+    "en": "Previous owner left {0}. You are the new owner now."
+  },
+  {
+    "re": "^(.+?)\\ was\\ assigned\\ a\\ random\\ tribe\\ due\\ to\\ inactivity\\.$",
+    "zh": "由于长时间未行动，{0} 被分配了随机部落。",
+    "en": "{0} was assigned a random tribe due to inactivity."
+  },
+  {
+    "re": "^(.+?)\\ reduces\\ the\\ price\\ of\\ all\\ technologies\\ by\\ (.+?)%!$",
+    "zh": "{1} 使所有科技的价格降低 {0}%！",
+    "en": "{1} reduces the price of all technologies by {0}%!"
+  },
+  {
+    "re": "^You\\ lost\\ (.+?)\\ because\\ you\\ did\\ not\\ show\\ up\\ in\\ time\\.$",
+    "zh": "你因未按时到场而输掉了{0}。",
+    "en": "You lost {0} because you did not show up in time."
+  },
+  {
+    "re": "^Your\\ turn\\ in\\ (.+?)\\ was\\ skipped\\ since\\ you\\ timed\\ out\\.$",
+    "zh": "由于超时，你在 {0} 的回合已被跳过。",
+    "en": "Your turn in {0} was skipped since you timed out."
+  },
+  {
+    "re": "^(.+?)\\ resigned\\ from\\ the\\ game\\ (.+?)\\ and\\ is\\ now\\ frozen\\.$",
+    "zh": "{0} 已退出游戏 {1}，现在处于冻结状态。",
+    "en": "{0} resigned from the game {1} and is now frozen."
+  },
+  {
+    "re": "^Peace\\ treaty\\ pending\\.\\ Waiting\\ for\\ (.+?)\\ to\\ respond$",
+    "zh": "和平条约待处理。正在等待 {0} 回应",
+    "en": "Peace treaty pending. Waiting for {0} to respond"
+  },
+  {
+    "re": "^We\\ are\\ waiting\\ for\\ you\\ to\\ play\\ in\\ (.+?)\\.\\ Come\\ on!!$",
+    "zh": "我们都在等你到 {0} 里行动。快来！！",
+    "en": "We are waiting for you to play in {0}. Come on!!"
+  },
+  {
+    "re": "^You\\ need\\ to\\ research\\ (.+?)\\ to\\ be\\ able\\ to\\ move\\ here$",
+    "zh": "你需要研究{0}才能移动到此处",
+    "en": "You need to research {0} to be able to move here"
+  },
+  {
+    "re": "^You\\ need\\ to\\ research\\ (.+?)\\ to\\ enable\\ this\\ action\\.$",
+    "zh": "你需要研究{0}才能执行此操作。",
+    "en": "You need to research {0} to enable this action."
+  },
+  {
+    "re": "^You\\ found\\ a\\ friendly\\ (.+?)\\ who\\ joined\\ your\\ tribe!$",
+    "zh": "你遇到了一位友善的{0}，他加入了你的部落！",
+    "en": "You found a friendly {0} who joined your tribe!"
+  },
+  {
+    "re": "^You\\ must\\ research\\ (.+?)\\ before\\ you\\ can\\ learn\\ (.+?)\\.$",
+    "zh": "你必须先研究 {0}，才能学习 {1}。",
+    "en": "You must research {0} before you can learn {1}."
+  },
+  {
+    "re": "^(.+?)\\ was\\ automatically\\ kicked\\ from\\ the\\ game\\ (.+?)\\.$",
+    "zh": "{0} 已被自动移出游戏 {1}。",
+    "en": "{0} was automatically kicked from the game {1}."
+  },
+  {
+    "re": "^You\\ can\\ now\\ confirm\\ your\\ participation\\ in\\ (.+?)\\.$",
+    "zh": "你现在可以确认参加 {0} 了。",
+    "en": "You can now confirm your participation in {0}."
+  },
+  {
+    "re": "^(.+?)\\ established\\ an\\ embassy\\ in\\ the\\ (.+?)\\ capital\\.$",
+    "zh": "{0}在{1}的首都建立了大使馆。",
+    "en": "{0} established an embassy in the {1} capital."
+  },
+  {
+    "re": "^(.+?)\\ has\\ rejected\\ the\\ peace\\ treaty\\ you\\ offered\\.$",
+    "zh": "{0} 拒绝了你提出的和平条约。",
+    "en": "{0} has rejected the peace treaty you offered."
+  },
+  {
+    "re": "^Reduce\\ the\\ price\\ of\\ all\\ technologies\\ by\\ (.+?)%\\.$",
+    "zh": "所有科技的价格降低 {0}%。",
+    "en": "Reduce the price of all technologies by {0}%."
+  },
+  {
+    "re": "^Freeze\\ (.+?)\\ more\\ tiles\\ to\\ reach\\ the\\ next\\ level$",
+    "zh": "再冻结 {0} 块格子即可达到下一等级",
+    "en": "Freeze {0} more tiles to reach the next level"
+  },
+  {
+    "re": "^All\\ players\\ in\\ (.+?)\\ responded\\ to\\ invitations\\.$",
+    "zh": "{0} 中的所有玩家都已回应邀请。",
+    "en": "All players in {0} responded to invitations."
+  },
+  {
+    "re": "^Waiting\\ for\\ (.+?)\\ (.+?)\\ to\\ accept\\ the\\ invitation$",
+    "zh": "正在等待 {0} {1} 接受邀请",
+    "en": "Waiting for {0} {1} to accept the invitation"
+  },
+  {
+    "re": "^Waiting\\ for\\ confirmation\\ period\\.\\\n<b>(.+?)</b>$",
+    "zh": "等待确认期结束。\n<b>{0}</b>",
+    "en": "Waiting for confirmation period.\n<b>{0}</b>"
+  },
+  {
+    "re": "^(.+?)\\ has\\ rejected\\ the\\ peace\\ treaty\\ from\\ (.+?)\\.$",
+    "zh": "{1} 拒绝了 {0} 的和平条约。",
+    "en": "{1} has rejected the peace treaty from {0}."
+  },
+  {
+    "re": "^Waiting\\ for\\ tournament\\ to\\ start\\.\\\n<b>(.+?)</b>$",
+    "zh": "正在等待锦标赛开始。\n<b>{0}</b>",
+    "en": "Waiting for tournament to start.\n<b>{0}</b>"
+  },
+  {
+    "re": "^Burn\\ (.+?)\\ more\\ tiles\\ to\\ reach\\ the\\ next\\ level$",
+    "zh": "再焚烧 {0} 格即可升到下一级",
+    "en": "Burn {0} more tiles to reach the next level"
+  },
+  {
+    "re": "^(.+?)\\ has\\ a\\ peace\\ treaty\\ with\\ your\\ enemy\\ (.+?)$",
+    "zh": "{0}与你的敌人{1}签有和平条约",
+    "en": "{0} has a peace treaty with your enemy {1}"
+  },
+  {
+    "re": "^produces\\ (.+?)\\ for\\ each\\ nearby\\ (.+?)\\ each\\ turn$",
+    "zh": "每回合为附近每个{1}生产 {0}",
+    "en": "produces {0} for each nearby {1} each turn"
+  },
+  {
+    "re": "^Confirm\\ your\\ participation\\ now\\.\\\n<b>(.+?)</b>$",
+    "zh": "请立即确认参赛。\n<b>{0}</b>",
+    "en": "Confirm your participation now.\n<b>{0}</b>"
+  },
+  {
+    "re": "^This\\ tournament\\ is\\ scheduled\\ to\\ start\\ (.+?)\\.$",
+    "zh": "本赛事计划于{0}开始。",
+    "en": "This tournament is scheduled to start {0}."
+  },
+  {
+    "re": "^Waiting\\ for\\ players\\ to\\ confirm\\.\\ \\((.+?)/(.+?)\\)$",
+    "zh": "等待玩家确认。（{0}/{1}）",
+    "en": "Waiting for players to confirm. ({0}/{1})"
+  },
+  {
+    "re": "^Will\\ grow\\ to\\ (.+?)\\ at\\ the\\ end\\ of\\ this\\ turn!$",
+    "zh": "本回合结束时将成长为 {0}！",
+    "en": "Will grow to {0} at the end of this turn!"
+  },
+  {
+    "re": "^(.+?)\\ starts\\ the\\ game\\ with\\ the\\ '(.+?)'\\ tech\\.$",
+    "zh": "{0}开局时拥有「{1}」科技。",
+    "en": "{0} starts the game with the '{1}' tech."
+  },
+  {
+    "re": "^(.+?)\\ starts\\ the\\ game\\ with\\ a\\ huge\\ capital\\.$",
+    "zh": "{0}开局即拥有一座巨型首都。",
+    "en": "{0} starts the game with a huge capital."
+  },
+  {
+    "re": "^Waiting\\ for\\ players\\ to\\ accept\\.\\ \\((.+?)/(.+?)\\)$",
+    "zh": "正在等待玩家接受。（{0}/{1}）",
+    "en": "Waiting for players to accept. ({0}/{1})"
+  },
+  {
+    "re": "^You\\ can\\ now\\ check\\ in\\ for\\ tournament\\ (.+?)\\.$",
+    "zh": "你现在可以为赛事 {0} 签到了。",
+    "en": "You can now check in for tournament {0}."
+  },
+  {
+    "re": "^Google\\ Play\\ authentication\\ failed\\ \\((.+?)\\)$",
+    "zh": "Google Play 认证失败（{0}）",
+    "en": "Google Play authentication failed ({0})"
+  },
+  {
+    "re": "^Unable\\ to\\ create\\ game,\\ no\\ players\\ \\((.+?)\\)$",
+    "zh": "无法创建游戏，没有玩家（{0}）",
+    "en": "Unable to create game, no players ({0})"
+  },
+  {
+    "re": "^(.+?)\\ failed\\ because\\ you\\ broke\\ the\\ rules\\.$",
+    "zh": "成就「{0}」失败：你违反了挑战规则。",
+    "en": "{0} failed because you broke the rules."
+  },
+  {
+    "re": "^You\\ manage\\ to\\ steal\\ the\\ secret\\ of\\ (.+?)!$",
+    "zh": "你成功窃取了{0}的奥秘！",
+    "en": "You manage to steal the secret of {0}!"
+  },
+  {
+    "re": "^(.+?)\\ poison\\ any\\ unit\\ that\\ step\\ on\\ them\\.$",
+    "zh": "{0} 会让踩上去的任何单位中毒。",
+    "en": "{0} poison any unit that step on them."
+  },
+  {
+    "re": "^(.+?)\\ is\\ now\\ connected\\ to\\ your\\ capital!$",
+    "zh": "{0}现已与你的首都连通！",
+    "en": "{0} is now connected to your capital!"
+  },
+  {
+    "re": "^You\\ joined\\ (.+?),\\ waiting\\ for\\ opponents$",
+    "zh": "你已加入{0}，正在等待对手",
+    "en": "You joined {0}, waiting for opponents"
+  },
+  {
+    "re": "^You\\ have\\ discovered\\ the\\ secret\\ of\\ (.+?)$",
+    "zh": "你发现了{0}的秘密",
+    "en": "You have discovered the secret of {0}"
+  },
+  {
+    "re": "^Research\\ (.+?)\\ to\\ extract\\ this\\ resource$",
+    "zh": "研究{0}以开采此资源",
+    "en": "Research {0} to extract this resource"
+  },
+  {
+    "re": "^(.+?)\\ was\\ destroyed\\ by\\ (.+?)\\ on\\ turn\\ (.+?)\\.$",
+    "zh": "{0}在第 {2} 回合被{1}消灭。",
+    "en": "{0} was destroyed by {1} on turn {2}."
+  },
+  {
+    "re": "^(.+?)\\ is\\ ready\\ to\\ start\\ on\\ your\\ command$",
+    "zh": "{0} 已准备就绪，等待你的指令开始",
+    "en": "{0} is ready to start on your command"
+  },
+  {
+    "re": "^Your\\ best\\ result\\ so\\ far\\ is\\ (.+?)\\ of\\ (.+?)$",
+    "zh": "你目前的最佳成绩为 {0} / {1}",
+    "en": "Your best result so far is {0} of {1}"
+  },
+  {
+    "re": "^You\\ can\\ only\\ build\\ one\\ (.+?)\\ per\\ city\\.$",
+    "zh": "每座城市只能建造一座{0}。",
+    "en": "You can only build one {0} per city."
+  },
+  {
+    "re": "^It\\ is\\ your\\ turn\\ to\\ pick\\ tribe\\ in\\ (.+?)$",
+    "zh": "轮到你在 {0} 中选择部落了",
+    "en": "It is your turn to pick tribe in {0}"
+  },
+  {
+    "re": "^(.+?)\\ has\\ ended,\\ check\\ to\\ see\\ who\\ won!$",
+    "zh": "{0} 已结束，快去看看谁赢了！",
+    "en": "{0} has ended, check to see who won!"
+  },
+  {
+    "re": "^Player\\ (.+?)\\ has\\ been\\ kicked\\ from\\ (.+?)\\.$",
+    "zh": "玩家 {0} 已被踢出 {1}。",
+    "en": "Player {0} has been kicked from {1}."
+  },
+  {
+    "re": "^It's\\ your\\ turn\\ to\\ pick\\ tribe\\ in\\ (.+?)!$",
+    "zh": "在{0}中轮到你来选部落了！",
+    "en": "It's your turn to pick tribe in {0}!"
+  },
+  {
+    "re": "^transforms\\ a\\ (.+?)\\ into\\ a\\ (.+?)\\ with\\ (.+?)$",
+    "zh": "用 {2} 将 {0} 变为 {1}",
+    "en": "transforms a {0} into a {1} with {2}"
+  },
+  {
+    "re": "^Friend\\ Code\\ copied\\ to\\ clipboard:\\ (.+?)$",
+    "zh": "好友代码已复制到剪贴板：{0}",
+    "en": "Friend Code copied to clipboard: {0}"
+  },
+  {
+    "re": "^You\\ cannot\\ do\\ this\\ right\\ now\\.\\ \\((.+?)\\)$",
+    "zh": "现在无法执行此操作。（{0}）",
+    "en": "You cannot do this right now. ({0})"
+  },
+  {
+    "re": "^You\\ have\\ been\\ removed\\ from\\ game\\ (.+?)$",
+    "zh": "你已被移出游戏 {0}",
+    "en": "You have been removed from game {0}"
+  },
+  {
+    "re": "^(.+?)\\ makes\\ it\\ possible\\ to\\ build\\ (.+?)$",
+    "zh": "{0} 让你可以建造 {1}",
+    "en": "{0} makes it possible to build {1}"
+  },
+  {
+    "re": "^(.+?)\\ and\\ (.+?)\\ are\\ no\\ longer\\ at\\ peace$",
+    "zh": "{0} 与 {1} 不再处于和平状态",
+    "en": "{0} and {1} are no longer at peace"
+  },
+  {
+    "re": "^Player\\ accepted\\ invitation\\ in\\ (.+?)\\.$",
+    "zh": "有玩家在 {0} 中接受了邀请。",
+    "en": "Player accepted invitation in {0}."
+  },
+  {
+    "re": "^(.+?)\\ has\\ been\\ destroyed\\ by\\ the\\ (.+?)!$",
+    "zh": "{0}已被{1}消灭！",
+    "en": "{0} has been destroyed by the {1}!"
+  },
+  {
+    "re": "^You\\ rejected\\ the\\ (.+?)\\ peace\\ treaty\\.$",
+    "zh": "你拒绝了{0}的和平条约。",
+    "en": "You rejected the {0} peace treaty."
+  },
+  {
+    "re": "^You\\ are\\ invited\\ to\\ a\\ new\\ game,\\ (.+?)$",
+    "zh": "你被邀请加入新游戏「{0}」",
+    "en": "You are invited to a new game, {0}"
+  },
+  {
+    "re": "^(.+?)\\ has\\ a\\ neutral\\ relation\\ to\\ (.+?)$",
+    "zh": "{0} 与 {1} 保持中立关系",
+    "en": "{0} has a neutral relation to {1}"
+  },
+  {
+    "re": "^Player\\ (.+?)\\ has\\ resigned\\ from\\ (.+?)\\.$",
+    "zh": "玩家 {0} 已退出 {1}。",
+    "en": "Player {0} has resigned from {1}."
+  },
+  {
+    "re": "^(.+?)\\ is\\ now\\ part\\ of\\ the\\ (.+?)\\ empire$",
+    "zh": "{0}现已并入{1}帝国",
+    "en": "{0} is now part of the {1} empire"
+  },
+  {
+    "re": "^(.+?)\\ still\\ has\\ (.+?)\\ to\\ make\\ a\\ move\\.$",
+    "zh": "{0}还有{1}的行动时间。",
+    "en": "{0} still has {1} to make a move."
+  },
+  {
+    "re": "^It\\ is\\ your\\ turn\\ in\\ (.+?)\\ \\(turn\\ (.+?)\\)$",
+    "zh": "轮到你在{0}中行动了（第 {1} 回合）",
+    "en": "It is your turn in {0} (turn {1})"
+  },
+  {
+    "re": "^The\\ winner\\ will\\ be\\ crowned\\ in\\ (.+?)$",
+    "zh": "冠军将在{0}后加冕",
+    "en": "The winner will be crowned in {0}"
+  },
+  {
+    "re": "^Steam\\ authentication\\ failed\\ \\((.+?)\\)$",
+    "zh": "Steam 认证失败（{0}）",
+    "en": "Steam authentication failed ({0})"
+  },
+  {
+    "re": "^Waiting\\ for\\ (.+?)\\ to\\ start\\ the\\ game$",
+    "zh": "正在等待 {0} 开始游戏",
+    "en": "Waiting for {0} to start the game"
+  },
+  {
+    "re": "^You\\ have\\ (.+?)\\ to\\ play\\ today's\\ game$",
+    "zh": "你有 {0} 的时间来完成今天的对局",
+    "en": "You have {0} to play today's game"
+  },
+  {
+    "re": "^Game\\ account\\ already\\ linked\\ \\((.+?)\\)$",
+    "zh": "游戏账号已关联（{0}）",
+    "en": "Game account already linked ({0})"
+  },
+  {
+    "re": "^You\\ have\\ been\\ promoted\\ to\\ the\\ (.+?)$",
+    "zh": "你已晋升至 {0}",
+    "en": "You have been promoted to the {0}"
+  },
+  {
+    "re": "^You\\ are\\ already\\ friends\\ with\\ (.+?)$",
+    "zh": "你已经是{0}的好友了",
+    "en": "You are already friends with {0}"
+  },
+  {
+    "re": "^Random\\ match\\ (.+?)\\ is\\ ready\\ to\\ go!$",
+    "zh": "随机对局 {0} 已准备就绪！",
+    "en": "Random match {0} is ready to go!"
+  },
+  {
+    "re": "^produces\\ (.+?)\\ for\\ each\\ nearby\\ (.+?)$",
+    "zh": "每个相邻的 {1} 产出 {0}",
+    "en": "produces {0} for each nearby {1}"
+  },
+  {
+    "re": "^(.+?)\\ discovered\\ the\\ secret\\ of\\ (.+?)$",
+    "zh": "{0} 发现了 {1} 的秘密",
+    "en": "{0} discovered the secret of {1}"
+  },
+  {
+    "re": "^It's\\ your\\ turn\\ in\\ (.+?)\\ \\(turn\\ (.+?)\\)$",
+    "zh": "轮到你了：{0}（第 {1} 回合）",
+    "en": "It's your turn in {0} (turn {1})"
+  },
+  {
+    "re": "^(.+?)\\ is\\ at\\ war\\ with\\ your\\ ally\\ (.+?)$",
+    "zh": "{0} 正在与你的盟友 {1} 交战",
+    "en": "{0} is at war with your ally {1}"
+  },
+  {
+    "re": "^Peace\\ treaty\\ with\\ (.+?)\\ confirmed!$",
+    "zh": "与{0}的和平条约已生效！",
+    "en": "Peace treaty with {0} confirmed!"
+  },
+  {
+    "re": "^User\\ authentication\\ failed\\ \\((.+?)\\)$",
+    "zh": "用户名验证失败（{0}）",
+    "en": "User authentication failed ({0})"
+  },
+  {
+    "re": "^(.+?)/(.+?)\\ technologies\\ researched$",
+    "zh": "已研究 {0}/{1} 项科技",
+    "en": "{0}/{1} technologies researched"
+  },
+  {
+    "re": "^User\\ account\\ already\\ used\\ \\((.+?)\\)$",
+    "zh": "该用户账号已被使用（{0}）",
+    "en": "User account already used ({0})"
+  },
+  {
+    "re": "^(.+?)\\ is\\ a\\ city\\ in\\ the\\ (.+?)\\ empire$",
+    "zh": "{0} 是 {1} 帝国的一座城市",
+    "en": "{0} is a city in the {1} empire"
+  },
+  {
+    "re": "^Tried\\ to\\ resend\\ auth\\ code\\ \\((.+?)\\)$",
+    "zh": "尝试重新发送验证码（{0}）",
+    "en": "Tried to resend auth code ({0})"
+  },
+  {
+    "re": "^adds\\ a\\ (.+?)\\ at\\ the\\ selected\\ tile$",
+    "zh": "在选中的格子上添加{0}",
+    "en": "adds a {0} at the selected tile"
+  },
+  {
+    "re": "^(.+?)\\ resigned\\ from\\ the\\ game\\ (.+?)\\.$",
+    "zh": "{0} 已从游戏 {1} 中认输。",
+    "en": "{0} resigned from the game {1}."
+  },
+  {
+    "re": "^(.+?)\\ has\\ a\\ peace\\ treaty\\ with\\ (.+?)$",
+    "zh": "{0} 与 {1} 签有和平条约",
+    "en": "{0} has a peace treaty with {1}"
+  },
+  {
+    "re": "^Your\\ unit\\ has\\ grown\\ into\\ a\\ (.+?)!$",
+    "zh": "你的单位已成长为{0}！",
+    "en": "Your unit has grown into a {0}!"
+  },
+  {
+    "re": "^Invalid\\ friendship\\ status\\ \\((.+?)\\)$",
+    "zh": "好友状态无效（{0}）",
+    "en": "Invalid friendship status ({0})"
+  },
+  {
+    "re": "^Game\\ ID\\ added\\ to\\ clipboard:\\ (.+?)$",
+    "zh": "游戏 ID 已复制到剪贴板：{0}",
+    "en": "Game ID added to clipboard: {0}"
+  },
+  {
+    "re": "^(.+?)\\ was\\ successfully\\ completed!$",
+    "zh": "已达成成就「{0}」！",
+    "en": "{0} was successfully completed!"
+  },
+  {
+    "re": "^Game\\ could\\ not\\ be\\ loaded\\ \\((.+?)\\)$",
+    "zh": "无法加载游戏（{0}）",
+    "en": "Game could not be loaded ({0})"
+  },
+  {
+    "re": "^You\\ have\\ been\\ removed\\ from\\ (.+?)$",
+    "zh": "你已被移出{0}",
+    "en": "You have been removed from {0}"
+  },
+  {
+    "re": "^Will\\ grow\\ to\\ (.+?)\\ in\\ (.+?)\\ turns\\.$",
+    "zh": "将在 {1} 回合后成长为{0}。",
+    "en": "Will grow to {0} in {1} turns."
+  },
+  {
+    "re": "^The\\ (.+?)\\ tribe\\ is\\ ruled\\ by\\ (.+?)\\.$",
+    "zh": "{0} 部落由 {1} 统治。",
+    "en": "The {0} tribe is ruled by {1}."
+  },
+  {
+    "re": "^(.+?)\\ is\\ still\\ on\\ the\\ old\\ server$",
+    "zh": "{0} 仍在使用旧版服务器",
+    "en": "{0} is still on the old server"
+  },
+  {
+    "re": "^Waiting\\ for\\ (.+?)\\ additional\\ (.+?)$",
+    "zh": "还需 {0} 名{1}",
+    "en": "Waiting for {0} additional {1}"
+  },
+  {
+    "re": "^You\\ have\\ been\\ invited\\ to\\ (.+?)\\.$",
+    "zh": "你已被邀请加入 {0}。",
+    "en": "You have been invited to {0}."
+  },
+  {
+    "re": "^(.+?)\\ was\\ disconnected\\ from\\ (.+?)$",
+    "zh": "{0}已与{1}断开连接",
+    "en": "{0} was disconnected from {1}"
+  },
+  {
+    "re": "^Your\\ (.+?)\\ has\\ attracted\\ a\\ (.+?)!$",
+    "zh": "你的{0}吸引了一只{1}！",
+    "en": "Your {0} has attracted a {1}!"
+  },
+  {
+    "re": "^(.+?)\\ give\\ (.+?)\\ every\\ (.+?)\\ turns\\.$",
+    "zh": "每 {1} 回合，{0} 产出 {2}。",
+    "en": "{0} give {2} every {1} turns."
+  },
+  {
+    "re": "^Game\\ account\\ not\\ linked\\ \\((.+?)\\)$",
+    "zh": "游戏账号未关联（{0}）",
+    "en": "Game account not linked ({0})"
+  },
+  {
+    "re": "^Waiting\\ for\\ (.+?)\\ to\\ pick\\ tribe$",
+    "zh": "正在等待 {0} 选择部落",
+    "en": "Waiting for {0} to pick tribe"
+  },
+  {
+    "re": "^First\\ to\\ reach\\ (.+?)\\ points\\ win$",
+    "zh": "率先获得 {0} 分的部落获胜",
+    "en": "First to reach {0} points win"
+  },
+  {
+    "re": "^(.+?)\\ is\\ now\\ on\\ the\\ new\\ server$",
+    "zh": "{0} 已迁至新服务器",
+    "en": "{0} is now on the new server"
+  },
+  {
+    "re": "^Reminder\\ already\\ sent\\ to\\ (.+?)$",
+    "zh": "已向 {0} 发送过提醒",
+    "en": "Reminder already sent to {0}"
+  },
+  {
+    "re": "^(.+?)/(.+?)\\ to\\ become\\ a\\ veteran\\.$",
+    "zh": "{0}/{1} 即可晋升老兵。",
+    "en": "{0}/{1} to become a veteran."
+  },
+  {
+    "re": "^Invalid\\ friend\\ request\\ \\((.+?)\\)$",
+    "zh": "好友请求无效（{0}）",
+    "en": "Invalid friend request ({0})"
+  },
+  {
+    "re": "^(.+?)\\ and\\ (.+?)\\ have\\ made\\ peace!$",
+    "zh": "{0} 与 {1} 达成和平！",
+    "en": "{0} and {1} have made peace!"
+  },
+  {
+    "re": "^You\\ finished\\ in\\ the\\ top\\ (.+?)\\.$",
+    "zh": "你最终进入前 {0} 名。",
+    "en": "You finished in the top {0}."
+  },
+  {
+    "re": "^is\\ worth\\ (.+?)\\ points\\ of\\ score$",
+    "zh": "价值 {0} 分",
+    "en": "is worth {0} points of score"
+  },
+  {
+    "re": "^You\\ are\\ now\\ the\\ owner\\ of\\ (.+?)$",
+    "zh": "你现在是 {0} 的房主",
+    "en": "You are now the owner of {0}"
+  },
+  {
+    "re": "^(.+?)\\ was\\ skipped\\ successfully$",
+    "zh": "已成功跳过 {0}",
+    "en": "{0} was skipped successfully"
+  },
+  {
+    "re": "^(.+?)\\ has\\ declared\\ war\\ on\\ you!$",
+    "zh": "{0}已向你宣战！",
+    "en": "{0} has declared war on you!"
+  },
+  {
+    "re": "^Must\\ be\\ built\\ next\\ to\\ a\\ (.+?)\\.$",
+    "zh": "必须建在 {0} 旁边。",
+    "en": "Must be built next to a {0}."
+  },
+  {
+    "re": "^(.+?)\\ opponents,\\ (.+?)\\ tiles\\ map$",
+    "zh": "{0} 个对手，{1} 格地图",
+    "en": "{0} opponents, {1} tiles map"
+  },
+  {
+    "re": "^(.+?)\\ can\\ only\\ be\\ built\\ once\\.$",
+    "zh": "{0}只能建造一次。",
+    "en": "{0} can only be built once."
+  },
+  {
+    "re": "^Refresh\\ token\\ expired\\ \\((.+?)\\)$",
+    "zh": "刷新令牌已过期（{0}）",
+    "en": "Refresh token expired ({0})"
+  },
+  {
+    "re": "^transforms\\ a\\ (.+?)\\ into\\ a\\ (.+?)$",
+    "zh": "将{0}转化为{1}",
+    "en": "transforms a {0} into a {1}"
+  },
+  {
+    "re": "^Must\\ be\\ on\\ a\\ tile\\ with\\ (.+?)\\.$",
+    "zh": "必须建在带有 {0} 的格子上。",
+    "en": "Must be on a tile with {0}."
+  },
+  {
+    "re": "^(.+?)\\ units,\\ (.+?)\\ tiles\\ empire$",
+    "zh": "拥有 {0} 个单位，帝国版图 {1} 格",
+    "en": "{0} units, {1} tiles empire"
+  },
+  {
+    "re": "^Internal\\ server\\ error\\ \\((.+?)\\)$",
+    "zh": "服务器内部错误（{0}）",
+    "en": "Internal server error ({0})"
+  },
+  {
+    "re": "^Your\\ (.+?)\\ upgraded\\ to\\ a\\ (.+?)!$",
+    "zh": "你的 {0} 升级为 {1}！",
+    "en": "Your {0} upgraded to a {1}!"
+  },
+  {
+    "re": "^Failed\\ to\\ kick\\ player\\ \\((.+?)\\)$",
+    "zh": "踢出玩家失败（{0}）",
+    "en": "Failed to kick player ({0})"
+  },
+  {
+    "re": "^You\\ won\\ on\\ walkover\\ in\\ (.+?)\\.$",
+    "zh": "你在 {0} 中因对手弃权而获胜。",
+    "en": "You won on walkover in {0}."
+  },
+  {
+    "re": "^You\\ are\\ signed\\ in\\ using\\ (.+?)$",
+    "zh": "你已使用 {0} 登录",
+    "en": "You are signed in using {0}"
+  },
+  {
+    "re": "^Friend\\ request\\ sent\\ to\\ (.+?)$",
+    "zh": "已向{0}发送好友请求",
+    "en": "Friend request sent to {0}"
+  },
+  {
+    "re": "^(.+?)/(.+?)\\ players\\ registered$",
+    "zh": "已报名 {0}/{1} 名玩家",
+    "en": "{0}/{1} players registered"
+  },
+  {
+    "re": "^Failed\\ to\\ pick\\ tribe\\ \\((.+?)\\)$",
+    "zh": "选择部落失败（{0}）",
+    "en": "Failed to pick tribe ({0})"
+  },
+  {
+    "re": "^(.+?)\\ activates\\ the\\ (.+?)\\ task$",
+    "zh": "{0} 会激活「{1}」任务",
+    "en": "{0} activates the {1} task"
+  },
+  {
+    "re": "^(.+?)\\ monuments,\\ (.+?)\\ temples$",
+    "zh": "{0} 座纪念碑，{1} 座神庙",
+    "en": "{0} monuments, {1} temples"
+  },
+  {
+    "re": "^Failed\\ to\\ start\\ game\\ \\((.+?)\\)$",
+    "zh": "无法开始游戏（{0}）",
+    "en": "Failed to start game ({0})"
+  },
+  {
+    "re": "^(.+?)\\ players,\\ (.+?)\\ tiles\\ map$",
+    "zh": "{0} 名玩家，{1} 格地图",
+    "en": "{0} players, {1} tiles map"
+  },
+  {
+    "re": "^Friendship\\ not\\ found\\ \\((.+?)\\)$",
+    "zh": "未找到好友关系（{0}）",
+    "en": "Friendship not found ({0})"
+  },
+  {
+    "re": "^Submit\\ failed,\\ busy\\ \\((.+?)\\)$",
+    "zh": "提交失败，服务器繁忙（{0}）",
+    "en": "Submit failed, busy ({0})"
+  },
+  {
+    "re": "^You\\ can\\ play\\ again\\ in\\ (.+?)$",
+    "zh": "你可以在 {0} 后再次游玩",
+    "en": "You can play again in {0}"
+  },
+  {
+    "re": "^\\((.+?)\\ for\\ each\\ nearby\\ (.+?)\\)$",
+    "zh": "（每相邻一个{1}提供 {0}）",
+    "en": "({0} for each nearby {1})"
+  },
+  {
+    "re": "^Parse\\ intent\\ failed\\ \\((.+?)\\)$",
+    "zh": "解析请求失败（{0}）",
+    "en": "Parse intent failed ({0})"
+  },
+  {
+    "re": "^(.+?)%\\ needed\\ for\\ next\\ star$",
+    "zh": "距离下一颗星还需 {0}%",
+    "en": "{0}% needed for next star"
+  },
+  {
+    "re": "^You\\ are\\ alone\\ in\\ (.+?)\\ now\\.$",
+    "zh": "现在{0}里只剩你一个人了。",
+    "en": "You are alone in {0} now."
+  },
+  {
+    "re": "^You\\ were\\ removed\\ from\\ (.+?)$",
+    "zh": "你已被移出 {0}",
+    "en": "You were removed from {0}"
+  },
+  {
+    "re": "^Peace\\ treaty\\ sent\\ to\\ (.+?)$",
+    "zh": "已向 {0} 发送和平条约",
+    "en": "Peace treaty sent to {0}"
+  },
+  {
+    "re": "^Unknown\\ error:\\ (.+?)\\ \\((.+?)\\)$",
+    "zh": "未知错误：{0}（{1}）",
+    "en": "Unknown error: {0} ({1})"
+  },
+  {
+    "re": "^(.+?)\\ needed\\ for\\ next\\ star$",
+    "zh": "距离下一颗星星还需 {0}",
+    "en": "{0} needed for next star"
+  },
+  {
+    "re": "^Report\\ game\\ failed\\ \\((.+?)\\)$",
+    "zh": "上报对局失败（{0}）",
+    "en": "Report game failed ({0})"
+  },
+  {
+    "re": "^Missing\\ game\\ state\\ \\((.+?)\\)$",
+    "zh": "缺少游戏状态（{0}）",
+    "en": "Missing game state ({0})"
+  },
+  {
+    "re": "^Invite\\ players\\ \\((.+?)/(.+?)\\)$",
+    "zh": "邀请玩家（{0}/{1}）",
+    "en": "Invite players ({0}/{1})"
+  },
+  {
+    "re": "^AI\\ Command\\ failed\\ \\((.+?)\\)$",
+    "zh": "AI 指令失败（{0}）",
+    "en": "AI Command failed ({0})"
+  },
+  {
+    "re": "^You\\ have\\ destroyed\\ (.+?)!$",
+    "zh": "你摧毁了{0}！",
+    "en": "You have destroyed {0}!"
+  },
+  {
+    "re": "^Next\\ level\\ in\\ (.+?)\\ turns$",
+    "zh": "升级还需 {0} 回合",
+    "en": "Next level in {0} turns"
+  },
+  {
+    "re": "^Out\\ of\\ turn\\ time\\ in\\ (.+?)$",
+    "zh": "在 {0} 中回合超时",
+    "en": "Out of turn time in {0}"
+  },
+  {
+    "re": "^This\\ tournament\\ is\\ (.+?)\\.$",
+    "zh": "本届锦标赛的状态为 {0}。",
+    "en": "This tournament is {0}."
+  },
+  {
+    "re": "^enables\\ movement\\ in\\ (.+?)$",
+    "zh": "解锁在 {0} 中移动的能力",
+    "en": "enables movement in {0}"
+  },
+  {
+    "re": "^instantly\\ gives\\ you\\ (.+?)$",
+    "zh": "立即获得 {0}",
+    "en": "instantly gives you {0}"
+  },
+  {
+    "re": "^Your\\ are\\ now\\ in\\ the\\ (.+?)$",
+    "zh": "你现在位于{0}",
+    "en": "Your are now in the {0}"
+  },
+  {
+    "re": "^They\\ think\\ you\\ are\\ (.+?)\\.$",
+    "zh": "他们觉得你很{0}。",
+    "en": "They think you are {0}."
+  },
+  {
+    "re": "^Produces\\ (.+?)\\ each\\ turn\\.$",
+    "zh": "每回合产出 {0}。",
+    "en": "Produces {0} each turn."
+  },
+  {
+    "re": "^Achievement\\ status:\\ (.+?)$",
+    "zh": "成就状态：{0}",
+    "en": "Achievement status: {0}"
+  },
+  {
+    "re": "^(.+?)\\ is\\ the\\ (.+?)\\ capital$",
+    "zh": "{0}是{1}的首都",
+    "en": "{0} is the {1} capital"
+  },
+  {
+    "re": "^Player\\ not\\ found\\ \\((.+?)\\)$",
+    "zh": "未找到该玩家（{0}）",
+    "en": "Player not found ({0})"
+  },
+  {
+    "re": "^Looking\\ for\\ player\\ (.+?)$",
+    "zh": "正在查找玩家 {0}",
+    "en": "Looking for player {0}"
+  },
+  {
+    "re": "^It\\ is\\ your\\ turn\\ to\\ (.+?)$",
+    "zh": "轮到你{0}",
+    "en": "It is your turn to {0}"
+  },
+  {
+    "re": "^produces\\ (.+?)\\ each\\ turn$",
+    "zh": "每回合产出 {0}",
+    "en": "produces {0} each turn"
+  },
+  {
+    "re": "^(.+?)/(.+?)\\ to\\ become\\ (.+?)\\.$",
+    "zh": "{0}/{1} 即可进化为 {2}。",
+    "en": "{0}/{1} to become {2}."
+  },
+  {
+    "re": "^Connection\\ error\\ \\((.+?)\\)$",
+    "zh": "连接错误（{0}）",
+    "en": "Connection error ({0})"
+  },
+  {
+    "re": "^Friendship\\ status:\\ (.+?)$",
+    "zh": "好友状态：{0}",
+    "en": "Friendship status: {0}"
+  },
+  {
+    "re": "^Waiting\\ for\\ (.+?)\\ to\\ (.+?)$",
+    "zh": "正在等待 {0} {1}",
+    "en": "Waiting for {0} to {1}"
+  },
+  {
+    "re": "^(.+?)\\ can\\ start\\ the\\ game$",
+    "zh": "{0} 可以开始游戏了",
+    "en": "{0} can start the game"
+  },
+  {
+    "re": "^Difficulty\\ bonus:\\ (.+?)%$",
+    "zh": "难度加成：{0}%",
+    "en": "Difficulty bonus: {0}%"
+  },
+  {
+    "re": "^(.+?)\\ players\\ registered$",
+    "zh": "已注册 {0} 名玩家",
+    "en": "{0} players registered"
+  },
+  {
+    "re": "^(.+?)\\ picked\\ (.+?)\\ reward\\.$",
+    "zh": "{0}选择了{1}奖励。",
+    "en": "{0} picked {1} reward."
+  },
+  {
+    "re": "^(.+?)\\ is\\ at\\ war\\ with\\ (.+?)$",
+    "zh": "{0} 正与 {1} 交战",
+    "en": "{0} is at war with {1}"
+  },
+  {
+    "re": "^Invalid\\ command\\ \\((.+?)\\)$",
+    "zh": "无效指令（{0}）",
+    "en": "Invalid command ({0})"
+  },
+  {
+    "re": "^Difficulty\\ bonus:\\ (.+?)$",
+    "zh": "难度加成：{0}",
+    "en": "Difficulty bonus: {0}"
+  },
+  {
+    "re": "^(.+?)\\ has\\ been\\ started\\.$",
+    "zh": "{0}已开始。",
+    "en": "{0} has been started."
+  },
+  {
+    "re": "^You\\ stayed\\ in\\ the\\ (.+?)$",
+    "zh": "你留在了{0}",
+    "en": "You stayed in the {0}"
+  },
+  {
+    "re": "^From\\ the\\ city\\ of\\ (.+?)\\.$",
+    "zh": "来自{0}城。",
+    "en": "From the city of {0}."
+  },
+  {
+    "re": "^Game\\ passed\\ on\\ to\\ (.+?)$",
+    "zh": "设备已交给 {0}",
+    "en": "Game passed on to {0}"
+  },
+  {
+    "re": "^Turn\\ started:\\ (.+?)\\ ago$",
+    "zh": "回合开始于：{0}前",
+    "en": "Turn started: {0} ago"
+  },
+  {
+    "re": "^(.+?),\\ pick\\ your\\ tribe$",
+    "zh": "{0}，选择你的部落",
+    "en": "{0}, pick your tribe"
+  },
+  {
+    "re": "^produces\\ (.+?)\\ for\\ (.+?)$",
+    "zh": "为{1}产出 {0}",
+    "en": "produces {0} for {1}"
+  },
+  {
+    "re": "^Reminder\\ sent\\ to\\ (.+?)$",
+    "zh": "已向{0}发送提醒",
+    "en": "Reminder sent to {0}"
+  },
+  {
+    "re": "^(.+?)\\ has\\ been\\ closed\\.$",
+    "zh": "{0}已关闭。",
+    "en": "{0} has been closed."
+  },
+  {
+    "re": "^Game\\ not\\ found\\ \\((.+?)\\)$",
+    "zh": "未找到游戏（{0}）",
+    "en": "Game not found ({0})"
+  },
+  {
+    "re": "^resigned\\ on\\ turn\\ (.+?)$",
+    "zh": "在第 {0} 回合认输",
+    "en": "resigned on turn {0}"
+  },
+  {
+    "re": "^User\\ not\\ found\\ \\((.+?)\\)$",
+    "zh": "未找到用户（{0}）",
+    "en": "User not found ({0})"
+  },
+  {
+    "re": "^Favourites\\ \\((.+?)/(.+?)\\)$",
+    "zh": "收藏（{0}/{1}）",
+    "en": "Favourites ({0}/{1})"
+  },
+  {
+    "re": "^Broke\\ peace\\ with\\ (.+?)$",
+    "zh": "与 {0} 的和平已破裂",
+    "en": "Broke peace with {0}"
+  },
+  {
+    "re": "^Server\\ version:\\ (.+?)$",
+    "zh": "服务器版本：{0}",
+    "en": "Server version: {0}"
+  },
+  {
+    "re": "^(.+?),\\ take\\ your\\ turn$",
+    "zh": "{0}，轮到你了",
+    "en": "{0}, take your turn"
+  },
+  {
+    "re": "^(.+?),\\ start\\ the\\ game$",
+    "zh": "{0}，开始游戏吧",
+    "en": "{0}, start the game"
+  },
+  {
+    "re": "^(.+?)\\ turn\\ time\\ limit$",
+    "zh": "回合时限：{0}",
+    "en": "{0} turn time limit"
+  },
+  {
+    "re": "^A\\ (.+?)\\ was\\ revealed!$",
+    "zh": "发现了 {0}！",
+    "en": "A {0} was revealed!"
+  },
+  {
+    "re": "^The\\ host\\ closed\\ (.+?)$",
+    "zh": "房主关闭了 {0}",
+    "en": "The host closed {0}"
+  },
+  {
+    "re": "^Train\\ a\\ new\\ (.+?)\\ (.+?)$",
+    "zh": "训练新的{0}{1}",
+    "en": "Train a new {0} {1}"
+  },
+  {
+    "re": "^Map\\ Size:\\ (.+?)\\ tiles$",
+    "zh": "地图大小：{0} 格",
+    "en": "Map Size: {0} tiles"
+  },
+  {
+    "re": "^(.+?)\\ is\\ under\\ siege!$",
+    "zh": "{0}正被围攻！",
+    "en": "{0} is under siege!"
+  },
+  {
+    "re": "^Map\\ size:\\ (.+?)\\ tiles$",
+    "zh": "地图大小：{0} 格",
+    "en": "Map size: {0} tiles"
+  },
+  {
+    "re": "^Waiting\\ for\\ (.+?)\\.\\.\\.$",
+    "zh": "正在等待 {0}...",
+    "en": "Waiting for {0}..."
+  },
+  {
+    "re": "^Login\\ failed\\ \\((.+?)\\)$",
+    "zh": "登录失败（{0}）",
+    "en": "Login failed ({0})"
+  },
+  {
+    "re": "^(.+?)\\ items\\ restored$",
+    "zh": "已恢复 {0} 项",
+    "en": "{0} items restored"
+  },
+  {
+    "re": "^killed\\ on\\ turn\\ (.+?)$",
+    "zh": "在第 {0} 回合阵亡",
+    "en": "killed on turn {0}"
+  },
+  {
+    "re": "^Removed\\ player\\ (.+?)$",
+    "zh": "已移除玩家 {0}",
+    "en": "Removed player {0}"
+  },
+  {
+    "re": "^Last\\ move:\\ (.+?)\\ ago$",
+    "zh": "最后行动：{0}前",
+    "en": "Last move: {0} ago"
+  },
+  {
+    "re": "^You\\ finished\\ (.+?)\\.$",
+    "zh": "你最终获得{0}。",
+    "en": "You finished {0}."
+  },
+  {
+    "re": "^(.+?)\\ for\\ next\\ star$",
+    "zh": "距下一颗星星还差 {0}",
+    "en": "{0} for next star"
+  },
+  {
+    "re": "^Their\\ leader\\ (.+?)\\ $",
+    "zh": "他们的领袖{0} ",
+    "en": "Their leader {0} "
+  },
+  {
+    "re": "^(.+?)\\ was\\ completed$",
+    "zh": "{0} 已完成",
+    "en": "{0} was completed"
+  },
+  {
+    "re": "^(.+?)\\ is\\ playing\\.\\.\\.$",
+    "zh": "{0} 正在行动…",
+    "en": "{0} is playing..."
+  },
+  {
+    "re": "^Game\\ version:\\ (.+?)$",
+    "zh": "游戏版本：{0}",
+    "en": "Game version: {0}"
+  },
+  {
+    "re": "^(.+?)\\ won,\\ (.+?)\\ lost$",
+    "zh": "{0} 胜，{1} 负",
+    "en": "{0} won, {1} lost"
+  },
+  {
+    "re": "^Players\\ \\((.+?)/(.+?)\\)$",
+    "zh": "玩家（{0}/{1}）",
+    "en": "Players ({0}/{1})"
+  },
+  {
+    "re": "^score:\\ (.+?)\\ points$",
+    "zh": "分数：{0} 分",
+    "en": "score: {0} points"
+  },
+  {
+    "re": "^the\\ Faithful\\ (.+?)$",
+    "zh": "忠实的{0}",
+    "en": "the Faithful {0}"
+  },
+  {
+    "re": "^Ruler\\ of\\ the\\ (.+?)$",
+    "zh": "{0}的统治者",
+    "en": "Ruler of the {0}"
+  },
+  {
+    "re": "^Audio\\ volume\\ (.+?)$",
+    "zh": "音频音量 {0}",
+    "en": "Audio volume {0}"
+  },
+  {
+    "re": "^the\\ Terrible\\ (.+?)$",
+    "zh": "暴虐的{0}",
+    "en": "the Terrible {0}"
+  },
+  {
+    "re": "^Logged\\ in\\ as\\ (.+?)$",
+    "zh": "已登录为 {0}",
+    "en": "Logged in as {0}"
+  },
+  {
+    "re": "^Added\\ player\\ (.+?)$",
+    "zh": "已添加玩家 {0}",
+    "en": "Added player {0}"
+  },
+  {
+    "re": "^Created:\\ (.+?)\\ ago$",
+    "zh": "创建：{0}前",
+    "en": "Created: {0} ago"
+  },
+  {
+    "re": "^Updated:\\ (.+?)\\ ago$",
+    "zh": "更新：{0}前",
+    "en": "Updated: {0} ago"
+  },
+  {
+    "re": "^the\\ Pathetic\\ (.+?)$",
+    "zh": "可悲的{0}",
+    "en": "the Pathetic {0}"
+  },
+  {
+    "re": "^build\\ a\\ (.+?)\\ here$",
+    "zh": "在此建造 {0}",
+    "en": "build a {0} here"
+  },
+  {
+    "re": "^Queue\\ opens:\\ (.+?)$",
+    "zh": "排队开始：{0}",
+    "en": "Queue opens: {0}"
+  },
+  {
+    "re": "^gives\\ you\\ a\\ (.+?)$",
+    "zh": "让你获得 {0}",
+    "en": "gives you a {0}"
+  },
+  {
+    "re": "^(.+?)\\ Broke\\ Peace$",
+    "zh": "{0} 打破了和平",
+    "en": "{0} Broke Peace"
+  },
+  {
+    "re": "^Top\\ rating\\ (.+?)%$",
+    "zh": "最高评分 {0}%",
+    "en": "Top rating {0}%"
+  },
+  {
+    "re": "^Waiting\\ for\\ (.+?)$",
+    "zh": "正在等待 {0}",
+    "en": "Waiting for {0}"
+  },
+  {
+    "re": "^The\\ city\\ of\\ (.+?)$",
+    "zh": "{0}城",
+    "en": "The city of {0}"
+  },
+  {
+    "re": "^Total\\ value\\ (.+?)$",
+    "zh": "总价值 {0}",
+    "en": "Total value {0}"
+  },
+  {
+    "re": "^Game\\ mode:\\ (.+?)$",
+    "zh": "游戏模式：{0}",
+    "en": "Game mode: {0}"
+  },
+  {
+    "re": "^(.+?)\\ to\\ get\\ (.+?)$",
+    "zh": "{0}即可获得{1}",
+    "en": "{0} to get {1}"
+  },
+  {
+    "re": "^Game\\ Mode:\\ (.+?)$",
+    "zh": "游戏模式：{0}",
+    "en": "Game Mode: {0}"
+  },
+  {
+    "re": "^You\\ should\\ (.+?)$",
+    "zh": "你应该{0}",
+    "en": "You should {0}"
+  },
+  {
+    "re": "^Upgrade\\ to\\ (.+?)$",
+    "zh": "升级为 {0}",
+    "en": "Upgrade to {0}"
+  },
+  {
+    "re": "^Top\\ 100\\ of\\ (.+?)$",
+    "zh": "{0} 的前 100 名",
+    "en": "Top 100 of {0}"
+  },
+  {
+    "re": "^(.+?)\\ units\\ lost$",
+    "zh": "损失 {0} 个单位",
+    "en": "{0} units lost"
+  },
+  {
+    "re": "^(.+?)\\ was\\ kicked$",
+    "zh": "{0} 已被踢出",
+    "en": "{0} was kicked"
+  },
+  {
+    "re": "^(.+?)\\ turns\\ left$",
+    "zh": "剩余 {0} 回合",
+    "en": "{0} turns left"
+  },
+  {
+    "re": "^(.+?)\\ tiles\\ map\\.$",
+    "zh": "{0} 格地图。",
+    "en": "{0} tiles map."
+  },
+  {
+    "re": "^the\\ Divine\\ (.+?)$",
+    "zh": "神圣的 {0}",
+    "en": "the Divine {0}"
+  },
+  {
+    "re": "^Last\\ (.+?)\\ Games$",
+    "zh": "最近 {0} 局",
+    "en": "Last {0} Games"
+  },
+  {
+    "re": "^Objective:\\ (.+?)$",
+    "zh": "目标：{0}",
+    "en": "Objective: {0}"
+  },
+  {
+    "re": "^research\\ (.+?)\\.$",
+    "zh": "研究 {0}。",
+    "en": "research {0}."
+  },
+  {
+    "re": "^Map\\ Type:\\ (.+?)$",
+    "zh": "地图类型：{0}",
+    "en": "Map Type: {0}"
+  },
+  {
+    "re": "^(.+?)\\ level\\ up!$",
+    "zh": "{0}升级了！",
+    "en": "{0} level up!"
+  },
+  {
+    "re": "^(.+?)\\ opponents$",
+    "zh": "{0} 个对手",
+    "en": "{0} opponents"
+  },
+  {
+    "re": "^Tasks\\ (.+?)/(.+?)$",
+    "zh": "任务 {0}/{1}",
+    "en": "Tasks {0}/{1}"
+  },
+  {
+    "re": "^Log\\ in\\ to\\ (.+?)$",
+    "zh": "登录 {0}",
+    "en": "Log in to {0}"
+  },
+  {
+    "re": "^level\\ (.+?)/(.+?)$",
+    "zh": "等级 {0}/{1}",
+    "en": "level {0}/{1}"
+  },
+  {
+    "re": "^(.+?)/(.+?)\\ kills$",
+    "zh": "{0}/{1} 击杀",
+    "en": "{0}/{1} kills"
+  },
+  {
+    "re": "^(.+?)\\ tiles\\ map$",
+    "zh": "{0} 格地图",
+    "en": "{0} tiles map"
+  },
+  {
+    "re": "^Map\\ type:\\ (.+?)$",
+    "zh": "地图类型：{0}",
+    "en": "Map type: {0}"
+  },
+  {
+    "re": "^Top\\ score\\ (.+?)$",
+    "zh": "最高分 {0}",
+    "en": "Top score {0}"
+  },
+  {
+    "re": "^(.+?)\\ infected!$",
+    "zh": "{0}已被感染！",
+    "en": "{0} infected!"
+  },
+  {
+    "re": "^(.+?)/(.+?)\\ turns$",
+    "zh": "{0}/{1} 回合",
+    "en": "{0}/{1} turns"
+  },
+  {
+    "re": "^(.+?)\\ \\((.+?)\\ bot\\)$",
+    "zh": "{0}（{1} 机器人）",
+    "en": "{0} ({1} bot)"
+  },
+  {
+    "re": "^Entering\\ (.+?)!$",
+    "zh": "进入 {0}！",
+    "en": "Entering {0}!"
+  },
+  {
+    "re": "^Riots\\ in\\ (.+?)!$",
+    "zh": "{0} 爆发暴动！",
+    "en": "Riots in {0}!"
+  },
+  {
+    "re": "^produces\\ (.+?)$",
+    "zh": "产出 {0}",
+    "en": "produces {0}"
+  },
+  {
+    "re": "^(.+?)\\ Resigned$",
+    "zh": "{0} 认输了",
+    "en": "{0} Resigned"
+  },
+  {
+    "re": "^Stars\\ \\(\\+(.+?)\\)$",
+    "zh": "星星（+{0}）",
+    "en": "Stars (+{0})"
+  },
+  {
+    "re": "^You\\ meet\\ (.+?)$",
+    "zh": "你遇见了 {0}",
+    "en": "You meet {0}"
+  },
+  {
+    "re": "^(.+?)\\ map\\ type$",
+    "zh": "{0}地图类型",
+    "en": "{0} map type"
+  },
+  {
+    "re": "^Ruled\\ by\\ (.+?)$",
+    "zh": "由 {0} 统治",
+    "en": "Ruled by {0}"
+  },
+  {
+    "re": "^LOADING\\ (.+?)%$",
+    "zh": "加载中 {0}%",
+    "en": "LOADING {0}%"
+  },
+  {
+    "re": "^Disband\\ (.+?)$",
+    "zh": "解散 {0}",
+    "en": "Disband {0}"
+  },
+  {
+    "re": "^(.+?)\\ players$",
+    "zh": "{0} 名玩家",
+    "en": "{0} players"
+  },
+  {
+    "re": "^Ends\\ in\\ (.+?)$",
+    "zh": "{0} 后结束",
+    "en": "Ends in {0}"
+  },
+  {
+    "re": "^park\\ \\((.+?)p\\)$",
+    "zh": "公园（{0}点）",
+    "en": "park ({0}p)"
+  },
+  {
+    "re": "^do\\ (.+?)\\ here$",
+    "zh": "在此{0}",
+    "en": "do {0} here"
+  },
+  {
+    "re": "^Won\\ by:\\ (.+?)$",
+    "zh": "获胜方：{0}",
+    "en": "Won by: {0}"
+  },
+  {
+    "re": "^Confirm\\ (.+?)$",
+    "zh": "确认 {0}",
+    "en": "Confirm {0}"
+  },
+  {
+    "re": "^(.+?)\\ cities$",
+    "zh": "{0} 座城市",
+    "en": "{0} cities"
+  },
+  {
+    "re": "^Player\\ (.+?)$",
+    "zh": "玩家 {0}",
+    "en": "Player {0}"
+  },
+  {
+    "re": "^(.+?)\\ turns$",
+    "zh": "{0} 回合",
+    "en": "{0} turns"
+  },
+  {
+    "re": "^(.+?)\\ \\(you\\)$",
+    "zh": "{0}（你）",
+    "en": "{0} (you)"
+  },
+  {
+    "re": "^(.+?)\\ wins!$",
+    "zh": "{0} 获胜！",
+    "en": "{0} wins!"
+  },
+  {
+    "re": "^Move:\\ (.+?)$",
+    "zh": "行动：{0}",
+    "en": "Move: {0}"
+  },
+  {
+    "re": "^Ended\\ (.+?)$",
+    "zh": "结束于 {0}",
+    "en": "Ended {0}"
+  },
+  {
+    "re": "^Leave\\ (.+?)$",
+    "zh": "离开{0}",
+    "en": "Leave {0}"
+  },
+  {
+    "re": "^Turn:\\ (.+?)$",
+    "zh": "回合：{0}",
+    "en": "Turn: {0}"
+  },
+  {
+    "re": "^(.+?)\\ game$",
+    "zh": "{0}对局",
+    "en": "{0} game"
+  },
+  {
+    "re": "^(.+?)\\ city$",
+    "zh": "{0} 座城市",
+    "en": "{0} city"
+  },
+  {
+    "re": "^(.+?)\\ skin$",
+    "zh": "{0}皮肤",
+    "en": "{0} skin"
+  },
+  {
+    "re": "^(.+?)\\ left$",
+    "zh": "剩余 {0}",
+    "en": "{0} left"
+  },
+  {
+    "re": "^Turn\\ (.+?)$",
+    "zh": "第 {0} 回合",
+    "en": "Turn {0}"
+  },
+  {
+    "re": "^(.+?)\\ more$",
+    "zh": "还有 {0}",
+    "en": "{0} more"
+  },
+  {
+    "re": "^Game\\ (.+?)$",
+    "zh": "游戏 {0}",
+    "en": "Game {0}"
+  },
+  {
+    "re": "^(.+?)/(.+?)$",
+    "zh": "{0}/{1}",
+    "en": "{0}/{1}"
+  },
+  {
+    "re": "^Hi\\ (.+?)!$",
+    "zh": "你好，{0}！",
+    "en": "Hi {0}!"
+  }
+]

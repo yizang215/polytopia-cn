@@ -1,0 +1,30 @@
+# Build & packaging outputs
+**/bin/
+**/obj/
+dist/
+build/
+*.spec
+*.exe
+*.dll
+*.zip
+*.log
+*.pdb
+
+# Local tools, dumps, raw game assets & debug screenshots
+tools/
+extract/
+dumper/
+shots/
+release/
+plugin/data-test/
+scripts/*.py
+translation/chunk*.json
+translation/all_unique.json
+
+# OS / editor noise
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini

@@ -1,0 +1,94 @@
+[
+  {
+    "pattern": "^Audio volume (\\d+)$",
+    "replacement": "音频音量 $1"
+  },
+  {
+    "pattern": "^Audio Volume (\\d+)$",
+    "replacement": "音频音量 $1"
+  },
+  {
+    "pattern": "^UI Scale (\\d+)$",
+    "replacement": "界面缩放 $1"
+  },
+  {
+    "pattern": "^Turn (\\d+)$",
+    "replacement": "第 $1 回合"
+  },
+  {
+    "pattern": "^Turn (\\d+) of (\\d+)$",
+    "replacement": "第 $1 / $2 回合"
+  },
+  {
+    "pattern": "^Stars \\(\\+(\\d+)\\)$",
+    "replacement": "星星（+$1）"
+  },
+  {
+    "pattern": "^Star \\(\\+(\\d+)\\)$",
+    "replacement": "星星（+$1）"
+  },
+  {
+    "pattern": "^(\\d+)x speed$",
+    "replacement": "$1 倍速"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)Great(</color>)?$",
+    "replacement": "关系：$1极佳$2"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)Decent(</color>)?$",
+    "replacement": "关系：$1尚可$2"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)Indifferent(</color>)?$",
+    "replacement": "关系：$1漠然$2"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)Poor(</color>)?$",
+    "replacement": "关系：$1较差$2"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)Horrible(</color>)?$",
+    "replacement": "关系：$1恶劣$2"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)Neutral(</color>)?$",
+    "replacement": "关系：$1中立$2"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)Ally(</color>)?$",
+    "replacement": "关系：$1盟友$2"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)Enemy(</color>)?$",
+    "replacement": "关系：$1敌对$2"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)At War(</color>)?$",
+    "replacement": "关系：$1交战中$2"
+  },
+  {
+    "pattern": "^Relation: (<color=[^>]+>)At Peace(</color>)?$",
+    "replacement": "关系：$1和平$2"
+  },
+  {
+    "pattern": "^Opinion: ([+-]?\\d+)$",
+    "replacement": "好感：$1"
+  },
+  {
+    "pattern": "^Score: ([\\d,]+)$",
+    "replacement": "分数：$1"
+  },
+  {
+    "pattern": "^Stars: ([\\d,]+)$",
+    "replacement": "星星：$1"
+  },
+  {
+    "pattern": "^Turn started: (.+) ago$",
+    "replacement": "回合开始于：$1前"
+  },
+  {
+    "pattern": "^(\\d+)(?:st|nd|rd|th)$",
+    "replacement": "第 $1 名"
+  }
+]
