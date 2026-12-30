@@ -47,13 +47,27 @@ namespace PolytopiaChinese
             catch { return false; }
         }
 
-        private static void ImproveCjkLineSpacing(TMP_Text t, string text)
+        internal static void ImproveCjkLineSpacing(TMP_Text t, string text)
         {
             if (t == null || string.IsNullOrEmpty(text)) return;
-            if (text.Length < 14 && text.IndexOf('\n') < 0) return;
             try
             {
-                if (t.lineSpacing < 14f) t.lineSpacing = 14f;
+                bool multi = text.IndexOf('\n') >= 0;
+                if (!multi)
+                {
+                    try { multi = t.textInfo != null && t.textInfo.lineCount > 1; } catch { }
+                }
+                if (!multi)
+                {
+                    bool canWrap = true;
+                    try { canWrap = t.textWrappingMode != TextWrappingModes.NoWrap; } catch { }
+                    if (canWrap && text.Length >= 7) multi = true;
+                }
+                if (!multi) return;
+
+                if (t.lineSpacing < 28f) t.lineSpacing = 28f;
+                if ((text.Contains("\n\n") || text.Length >= 20) && t.paragraphSpacing < 12f)
+                    t.paragraphSpacing = 12f;
             }
             catch { }
         }

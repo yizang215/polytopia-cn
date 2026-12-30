@@ -17,7 +17,7 @@ namespace PolytopiaChinese
     public class Plugin : BasePlugin
     {
         public const string Guid = "com.mwj.polytopia.zhcn";
-        public const string Version = "2.0.0";
+        public const string Version = "2.1.0";
 
         internal new static ManualLogSource Log;
         internal static string DataDir;
@@ -91,7 +91,9 @@ namespace PolytopiaChinese
                 {
                     var prefix = typeof(TextPatch).GetMethod(nameof(TextPatch.Prefix),
                         System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
-                    harmony.Patch(setter, prefix: new HarmonyMethod(prefix));
+                    var postfix = typeof(TextPatch).GetMethod(nameof(TextPatch.Postfix),
+                        System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
+                    harmony.Patch(setter, prefix: new HarmonyMethod(prefix), postfix: new HarmonyMethod(postfix));
                     Log.LogInfo("patched TMP_Text.set_text");
                 }
                 else
@@ -152,6 +154,18 @@ namespace PolytopiaChinese
             }
             __0 = tr;
         }
+
+        internal static void Postfix(TMP_Text __instance)
+        {
+            if (__instance == null) return;
+            try
+            {
+                var s = __instance.text;
+                if (!string.IsNullOrEmpty(s) && TextUtil.HasCjk(s))
+                    TextUtil.ImproveCjkLineSpacing(__instance, s);
+            }
+            catch { }
+        }
     }
 
     internal static class LegacyTextPatch
@@ -165,6 +179,7 @@ namespace PolytopiaChinese
                 {
                     LegacyFont.EnsureCreated(Plugin.Log);
                     if (LegacyFont.Cjk != null && __instance != null) __instance.font = LegacyFont.Cjk;
+                    if (__instance != null && __instance.lineSpacing < 1.30f) __instance.lineSpacing = 1.30f;
                 }
                 catch { }
                 return;
@@ -179,6 +194,7 @@ namespace PolytopiaChinese
             {
                 LegacyFont.EnsureCreated(Plugin.Log);
                 if (LegacyFont.Cjk != null && __instance != null) __instance.font = LegacyFont.Cjk;
+                if (__instance != null && __instance.lineSpacing < 1.30f) __instance.lineSpacing = 1.30f;
             }
             catch { }
             __0 = tr;

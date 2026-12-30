@@ -172,6 +172,18 @@ namespace PolytopiaChinese
             fa.atlasPopulationMode = AtlasPopulationMode.Dynamic;
             fa.isMultiAtlasTexturesEnabled = true;
 
+            try
+            {
+                var fi = fa.faceInfo;
+                if (fi.pointSize > 0f)
+                {
+                    fi.scale = fi.scale > 0f ? Math.Min(fi.scale, 0.92f) : 0.92f;
+                    fi.lineHeight = Math.Max(fi.lineHeight, fi.pointSize * 1.35f);
+                    fa.faceInfo = fi;
+                }
+            }
+            catch { }
+
             EnsureCleanMaterial(fa, log);
 
             // Warm up common glyphs so menu renders instantly on frame 1 without stale atlas queries

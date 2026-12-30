@@ -30,7 +30,7 @@ try:
 except ImportError:
     winreg = None
 
-APP_VERSION = "2.0.0"
+APP_VERSION = "2.1.0"
 APP_ID = "874390"
 GAME_FOLDER_NAME = "The Battle of Polytopia"
 GAME_EXE_NAME = "Polytopia.exe"

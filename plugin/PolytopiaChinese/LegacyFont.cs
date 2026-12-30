@@ -48,6 +48,7 @@ namespace PolytopiaChinese
                 {
                     EnsureCreated(Plugin.Log);
                     if (Cjk != null && t.font != Cjk) t.font = Cjk;
+                    if (t.lineSpacing < 1.30f) t.lineSpacing = 1.30f;
                 }
                 catch { }
                 return false;
@@ -65,6 +66,7 @@ namespace PolytopiaChinese
             {
                 EnsureCreated(Plugin.Log);
                 if (Cjk != null && t.font != Cjk) t.font = Cjk;
+                if (t.lineSpacing < 1.30f) t.lineSpacing = 1.30f;
                 t.text = tr;
                 return true;
             }
